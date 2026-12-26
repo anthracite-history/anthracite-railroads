@@ -1,0 +1,632 @@
+{
+ "about": "Every place a spur, branch, siding or trolley line joins another mapped line. A line only counts as connected through a record here. 'junction' records must name the sheet(s) on which the joining track was seen; 'continuation' records join two features that are one continuous track split for dates or owners. Format: see DATA-FORMAT.md.",
+ "junctions": [
+  {
+   "line": "reading-trevorton-west",
+   "end": "start",
+   "joins": "reading-shamokin-trevorton",
+   "kind": "continuation",
+   "note": "One continuous OpenStreetMap way, split at Trevorton for its different builders."
+  },
+  {
+   "line": "prr-minersville-branch",
+   "end": "start",
+   "joins": "prr-wetherill-jct-st-clair-pottsville",
+   "kind": "continuation",
+   "note": "One continuous OpenStreetMap route, split at Pottsville."
+  },
+  {
+   "line": "prr-morea-new-boston-junction",
+   "end": "start",
+   "joins": "prr-wetherill-jct-st-clair-pottsville",
+   "kind": "continuation",
+   "note": "The Pottsville & Mahanoy line, split at Wetherill Junction."
+  },
+  {
+   "line": "reading-mill-creek-port-carbon-st-clair",
+   "end": "end",
+   "joins": "reading-mill-creek-wetherill",
+   "kind": "continuation",
+   "note": "One continuous OpenStreetMap route down Mill Creek."
+  },
+  {
+   "line": "prr-wetherill-jct-st-clair-pottsville",
+   "end": "start",
+   "joins": "reading-mill-creek-port-carbon-st-clair",
+   "kind": "junction",
+   "checked": [
+    "usgs-mahanoy-1893-62k"
+   ],
+   "note": "Wetherill Junction, labelled on the 1893 sheet, where the Pennsylvania and Reading tracks come together in Mill Creek. Heydinger records the Pennsylvania's trackage rights over the Reading from Wetherill Junction to Frackville."
+  },
+  {
+   "line": "reading-shamokin-trevorton",
+   "end": "start",
+   "joins": "reading-shamokin-reed",
+   "kind": "junction",
+   "checked": [
+    "usgs-shamokin-1893-62k"
+   ],
+   "note": "South of Shamokin the 1893 sheet draws the track continuous through this point."
+  },
+  {
+   "line": "reading-ashland-upper-route",
+   "end": "start",
+   "joins": "reading-st-nicholas-ashland",
+   "kind": "junction",
+   "checked": [
+    "usgs-catawissa-1894-62k",
+    "usgs-ashland-1947-24k"
+   ],
+   "note": "East of Ashland both sheets draw the track continuous through this point."
+  },
+  {
+   "line": "reading-ashland-upper-route",
+   "end": "end",
+   "joins": "reading-ashland-gordon-locust-gap",
+   "kind": "junction",
+   "checked": [
+    "usgs-catawissa-1894-62k",
+    "usgs-mount-carmel-1947-24k"
+   ],
+   "note": "At Locust Dale both sheets draw the line from Ashland meeting the line to Locust Gap."
+  },
+  {
+   "line": "lv-new-boston-branch",
+   "end": "end",
+   "joins": "prr-morea-new-boston-junction",
+   "kind": "junction",
+   "checked": [
+    "usgs-shenandoah-1950-24k"
+   ],
+   "note": "At Morea the 1950 sheet draws the Lehigh Valley and Pennsylvania tracks running into one. On the 1893 sheet they run side by side here and no meeting is drawn, so this junction may be later than 1893."
+  },
+  {
+   "line": "spur-gilberton-colliery",
+   "end": "end",
+   "joins": "reading-st-nicholas-ashland",
+   "kind": "junction",
+   "checked": [
+    "usgs-mahanoy-1893-62k"
+   ],
+   "note": "The 1893 sheet draws the breaker tracks at Gilberton running into the main line here."
+  },
+  {
+   "line": "spur-sayre-colliery",
+   "at": [
+    -76.39922,
+    40.80381
+   ],
+   "end": "start",
+   "joins": "lv-raven-run-centralia-mount-carmel",
+   "kind": "junction",
+   "checked": [
+    "usgs-mount-carmel-1947-24k"
+   ],
+   "note": "The 1947 sheet draws a siding leaving the Lehigh Valley here and running east toward the colliery."
+  },
+  {
+   "line": "spur-tunnel-ridge-colliery",
+   "end": "start",
+   "joins": "reading-east-mahanoy-jct-st-nicholas",
+   "kind": "junction",
+   "checked": [
+    "usgs-shenandoah-1950-24k"
+   ],
+   "note": "The 1950 sheet draws a siding leaving the main line here and running east along it."
+  },
+  {
+   "line": "reading-schuylkill-susquehanna-auburn-pine-grove",
+   "end": "start",
+   "joins": "reading-port-clinton-schuylkill-haven",
+   "kind": "junction",
+   "checked": [
+    "usgs-pottsville-1891-62k"
+   ],
+   "note": "At Auburn the 1891 sheet draws the Schuylkill & Susquehanna Branch curving in from the west to meet the main line here."
+  },
+  {
+   "line": "reading-brookside-branch-tremont-good-spring",
+   "end": "start",
+   "joins": "lebanon-tremont-lorberry-tremont",
+   "kind": "junction",
+   "checked": [
+    "usgs-pine-grove-1892-62k"
+   ],
+   "note": "At Tremont the 1892 sheet draws the track continuous from the Lorberry Junction line north through the town; both were the Swatara Railroad."
+  },
+  {
+   "line": "reading-brookside-branch-good-spring-brookside",
+   "end": "start",
+   "joins": "reading-brookside-branch-tremont-good-spring",
+   "kind": "continuation",
+   "note": "One track, split where today's rails end."
+  },
+  {
+   "line": "reading-mount-eagle-branch",
+   "end": "start",
+   "joins": "lebanon-tremont-lorberry-tremont",
+   "kind": "junction",
+   "checked": [
+    "usgs-pine-grove-1892-62k"
+   ],
+   "note": "At Tremont the 1892 sheet draws the Mount Eagle Branch leaving the line south of the town."
+  },
+  {
+   "line": "reading-middle-creek-branch",
+   "end": "start",
+   "joins": "reading-tremont-extension",
+   "kind": "junction",
+   "checked": [
+    "usgs-pine-grove-1892-62k"
+   ],
+   "note": "The 1892 sheet draws the Middle Creek line curving in to meet the Tremont Extension here."
+  },
+  {
+   "line": "cnj-tunnel-branch-tamaqua-lansford",
+   "end": "start",
+   "joins": "little-schuylkill-tamaqua-east-mahanoy-jct",
+   "kind": "junction",
+   "checked": [
+    "usgs-hazleton-1893-62k"
+   ],
+   "note": "At Tamaqua the 1893 sheet draws the Panther Creek line curving in from the southeast to meet the line through the town."
+  },
+  {
+   "line": "lv-delano-mahanoy-city",
+   "at": [
+    -76.137934,
+    40.801355
+   ],
+   "end": "end",
+   "joins": "prr-morea-new-boston-junction",
+   "kind": "junction",
+   "checked": [
+    "usgs-shenandoah-1950-24k"
+   ],
+   "note": "OpenStreetMap track joins the Lehigh Valley line to the Pennsylvania line at New Boston Junction; the satellite imagery shows the grade continuous."
+  },
+  {
+   "line": "prr-shamokin-paxinos-reed",
+   "at": [
+    -76.590209,
+    40.868385
+   ],
+   "end": "end",
+   "joins": "reading-shamokin-reed",
+   "kind": "junction",
+   "checked": [
+    "usgs-shamokin-1969-24k"
+   ],
+   "note": "The 1969 sheet draws the Pennsylvania track continuous through here into the Reading line at Reed."
+  },
+  {
+   "line": "reading-gordon-planes",
+   "at": [
+    -76.34665,
+    40.750866
+   ],
+   "end": "end",
+   "joins": "reading-ashland-gordon-locust-gap",
+   "kind": "junction",
+   "checked": [
+    "usgs-ashland-1947-24k"
+   ],
+   "note": "At Gordon the 1947 sheet draws the line from the foot of the planes running into the wye with the main line."
+  },
+  {
+   "line": "reading-tremont-extension",
+   "at": [
+    -76.388416,
+    40.626481
+   ],
+   "end": "end",
+   "joins": "lebanon-tremont-lorberry-tremont",
+   "kind": "junction",
+   "checked": [
+    "usgs-pine-grove-1954-24k"
+   ],
+   "note": "At Tremont the 1954 sheet draws the track continuous from the Tremont Extension into the line south of town."
+  },
+  {
+   "line": "lebanon-tremont-pine-grove-lorberry",
+   "at": [
+    -76.385617,
+    40.552777
+   ],
+   "end": "end",
+   "joins": "reading-schuylkill-susquehanna-auburn-pine-grove",
+   "kind": "junction",
+   "checked": [
+    "usgs-pine-grove-1954-24k"
+   ],
+   "note": "At Pine Grove the 1954 sheet draws the Lebanon & Tremont continuing down Swatara Creek to the Schuylkill & Susquehanna line."
+  },
+  {
+   "line": "lv-hazleton-weatherly",
+   "at": [
+    -75.979462,
+    40.949605
+   ],
+   "end": "end",
+   "joins": "lv-hazleton-audenried-delano",
+   "kind": "junction",
+   "checked": [
+    "usgs-hazleton-1947-24k"
+   ],
+   "note": "In Hazleton the 1947 sheet draws the curve joining the Lehigh Valley line from Weatherly to the line to Audenried."
+  },
+  {
+   "line": "lv-new-boston-branch",
+   "at": [
+    -76.135898,
+    40.802785
+   ],
+   "end": "end",
+   "joins": "lv-delano-mahanoy-city",
+   "kind": "junction",
+   "checked": [
+    "esri-world-imagery"
+   ],
+   "note": "OpenStreetMap track; the satellite imagery shows the grade curving from the New Boston Branch into the Lehigh Valley line near Mahanoy City."
+  },
+  {
+   "line": "spur-centralia-colliery",
+   "end": "end",
+   "joins": "lv-raven-run-centralia-mount-carmel",
+   "kind": "junction",
+   "checked": [
+    "usgs-ashland-1947-24k"
+   ],
+   "note": "The 1947 sheet draws a second track beside the Lehigh Valley line at Centralia, joining it here."
+  },
+  {
+   "line": "spur-draper-colliery",
+   "end": "end",
+   "joins": "reading-st-nicholas-ashland",
+   "kind": "junction",
+   "checked": [
+    "usgs-shenandoah-1950-24k"
+   ],
+   "note": "The 1950 and 1893 sheets draw the colliery tracks at Gilberton running into the Reading line here."
+  },
+  {
+   "line": "spur-girard-colliery",
+   "end": "end",
+   "joins": "reading-st-nicholas-ashland",
+   "kind": "junction",
+   "checked": [
+    "usgs-ashland-1947-24k"
+   ],
+   "note": "The 1947 sheet draws a siding leaving the Reading line here at Girardville."
+  },
+  {
+   "line": "spur-kehley-run-colliery",
+   "end": "end",
+   "joins": "lv-delano-shenandoah-raven-run",
+   "kind": "junction",
+   "checked": [
+    "usgs-shenandoah-1950-24k"
+   ],
+   "note": "The 1950 and 1893 sheets draw the sidings at Kehley Run, north of Shenandoah, meeting the line here."
+  },
+  {
+   "line": "spur-kohinoor-colliery",
+   "end": "end",
+   "joins": "lv-delano-shenandoah-raven-run",
+   "kind": "junction",
+   "checked": [
+    "usgs-mahanoy-1893-62k"
+   ],
+   "note": "The 1893 sheet draws the Kohinoor colliery tracks running into the Lehigh Valley line here, west of Shenandoah."
+  },
+  {
+   "line": "spur-preston-no-3-colliery",
+   "end": "end",
+   "joins": "reading-st-nicholas-ashland",
+   "kind": "junction",
+   "checked": [
+    "usgs-ashland-1947-24k"
+   ],
+   "note": "The 1947 sheet draws a track (dashed, by then disused) running south from the Reading line here toward the colliery."
+  },
+  {
+   "line": "spur-stanton-colliery",
+   "end": "end",
+   "joins": "reading-st-nicholas-ashland",
+   "kind": "junction",
+   "checked": [
+    "usgs-mahanoy-1893-62k"
+   ],
+   "note": "The 1893 sheet draws the Stanton colliery at Maizeville right beside the Reading line, with its tracks joining here."
+  },
+  {
+   "line": "spur-middleport-creek",
+   "end": "end",
+   "joins": "schuylkill-valley-middleport-tuscarora",
+   "kind": "junction",
+   "checked": [
+    "usgs-pottsville-1891-62k"
+   ],
+   "note": "The 1891 sheet draws a track leaving the Schuylkill Valley line at Middleport and running up the creek to the northwest."
+  },
+  {
+   "line": "spur-stony-creek-frackville",
+   "end": "end",
+   "joins": "reading-frackville-mill-creek",
+   "kind": "junction",
+   "checked": [
+    "usgs-shenandoah-1950-24k"
+   ],
+   "note": "The 1950 sheet draws a track leaving the line north of Frackville and running east along Stony Creek."
+  },
+  {
+   "line": "spur-shamokin-north-prr",
+   "end": "start",
+   "joins": "prr-shamokin-paxinos-reed",
+   "kind": "junction",
+   "checked": [
+    "usgs-shamokin-1969-24k"
+   ],
+   "note": "The 1969 and 1893 sheets draw this track running off the Pennsylvania line at the north edge of Shamokin."
+  },
+  {
+   "line": "spur-shamokin-west-reading",
+   "end": "end",
+   "joins": "reading-enterprise-shamokin",
+   "kind": "junction",
+   "checked": [
+    "usgs-shamokin-1969-24k"
+   ],
+   "note": "The 1969 and 1893 sheets draw this track curving off the Reading line through the west side of Shamokin."
+  },
+  {
+   "line": "spur-mahanoy-tunnel-station",
+   "end": "start",
+   "joins": "reading-east-mahanoy-jct-st-nicholas",
+   "kind": "junction",
+   "checked": [
+    "usgs-delano-1949-24k"
+   ],
+   "note": "At Mahanoy Tunnel station the 1949 and 1893 sheets draw a second track leaving the main line here."
+  },
+  {
+   "line": "spur-big-mine-run",
+   "end": "start",
+   "joins": "reading-st-nicholas-ashland",
+   "kind": "junction",
+   "checked": [
+    "usgs-ashland-1947-24k"
+   ],
+   "note": "The 1947 and 1894 sheets draw a track running north up Big Mine Run from the line east of Ashland, toward the Bast Colliery."
+  },
+  {
+   "line": "spur-locust-gap-enterprise-prr",
+   "end": "start",
+   "joins": "prr-shamokin-mount-carmel",
+   "kind": "junction",
+   "checked": [
+    "usgs-catawissa-1894-62k"
+   ],
+   "note": "The 1894 sheet draws this track leaving the Pennsylvania line at Enterprise and running south up the creek toward Locust Gap."
+  },
+  {
+   "line": "spur-alaska-loop",
+   "end": "start",
+   "joins": "reading-locust-gap-enterprise",
+   "kind": "junction",
+   "checked": [
+    "usgs-mount-carmel-1947-24k"
+   ],
+   "note": "The 1947 sheet draws a loop track around the village of Alaska leaving the Reading line here; the 1894 sheet draws track on the same curve."
+  },
+  {
+   "line": "spur-big-mine-run-branch",
+   "end": "end",
+   "joins": "reading-ashland-upper-route",
+   "kind": "junction",
+   "checked": [
+    "usgs-ashland-1947-24k"
+   ],
+   "note": "The 1947 and 1894 sheets draw this track running up Big Mine Run from the Ashland Upper Route. OpenStreetMap names it the Big Mine Run Branch."
+  },
+  {
+   "line": "branch-shamokin-burnside",
+   "end": "end",
+   "joins": "spur-shamokin-west-reading",
+   "kind": "junction",
+   "checked": [
+    "usgs-shamokin-1943-62k"
+   ],
+   "note": "The 1893 and 1943 sheets draw this track coming north out of the run and joining the tracks that curve through the west side of Shamokin."
+  },
+  {
+   "line": "prr-shenandoah-division-connerton-lost-creek",
+   "end": "end",
+   "joins": "reading-st-nicholas-ashland",
+   "kind": "junction",
+   "checked": [
+    "usgs-ashland-1947-24k"
+   ],
+   "note": "The 1947 sheet draws this track curving down off the hillside and joining the Reading line east of Girardville."
+  },
+  {
+   "line": "prr-hammond-colliery-track",
+   "end": "end",
+   "joins": "prr-shenandoah-division-connerton-lost-creek",
+   "kind": "junction",
+   "checked": [
+    "usgs-catawissa-1894-62k"
+   ],
+   "note": "The 1894 sheet draws this track leaving the Shenandoah Division loop and running north toward Lost Creek."
+  },
+  {
+   "line": "lv-midvalley-branch",
+   "end": "end",
+   "joins": "lv-raven-run-centralia-mount-carmel",
+   "kind": "junction",
+   "checked": [
+    "usgs-ashland-1947-24k"
+   ],
+   "note": "The 1947 sheet draws this track running beside the Lehigh Valley line east of Montana and merging into it. (The 1894 edition, surveyed in 1889 before the branch was built, does not draw it.)"
+  },
+  {
+   "line": "spur-colorado-colliery",
+   "end": "end",
+   "joins": "prr-shenandoah-division-connerton-lost-creek",
+   "kind": "junction",
+   "checked": [
+    "usgs-catawissa-1894-62k"
+   ],
+   "note": "The 1894 sheet draws the colliery tracks leaving the Shenandoah Division loop here."
+  },
+  {
+   "line": "spur-hammond-colliery",
+   "end": "end",
+   "joins": "prr-hammond-colliery-track",
+   "kind": "junction",
+   "checked": [
+    "usgs-catawissa-1894-62k"
+   ],
+   "note": "The 1894 sheet draws the track north from the loop reaching the colliery buildings at Lost Creek here."
+  },
+  {
+   "line": "spur-midvalley-colliery",
+   "end": "end",
+   "joins": "lv-midvalley-branch",
+   "kind": "junction",
+   "checked": [
+    "usgs-ashland-1947-24k"
+   ],
+   "note": "The 1947 sheet draws the colliery track continuing west from the end of the Lehigh Valley branch here."
+  },
+  {
+   "line": "lv-mahanoy-city-yard-track",
+   "end": "end",
+   "joins": "reading-east-mahanoy-jct-st-nicholas",
+   "kind": "junction",
+   "checked": [
+    "usgs-shenandoah-1950-24k"
+   ],
+   "note": "The 1950 sheet draws this track curving south out of the yard and running into the tracks along the north edge of the town."
+  },
+  {
+   "line": "spur-mahanoy-city-colliery",
+   "end": "end",
+   "joins": "lv-mahanoy-city-yard-track",
+   "kind": "junction",
+   "checked": [
+    "usgs-shenandoah-1950-24k"
+   ],
+   "note": "The sheet draws the colliery track continuing along this track here."
+  },
+  {
+   "line": "spur-cuyler-colliery",
+   "joins": "spur-girard-mammoth-colliery",
+   "kind": "junction",
+   "checked": [
+    "pamma-bmsa-4614-001"
+   ],
+   "note": "The 1890 mine map draws the Cuyler breaker track running into the Girard Mammoth track here; both spurs were traced from it.",
+   "end": "end"
+  },
+  {
+   "line": "spur-shamokin-north-prr",
+   "at": [
+    -76.561978,
+    40.789966
+   ],
+   "end": "end",
+   "joins": "spur-shamokin-west-reading",
+   "kind": "junction",
+   "checked": [
+    "usgs-shamokin-1969-24k"
+   ],
+   "note": "The 1969 sheet draws this track continuous between the two Shamokin spurs."
+  },
+  {
+   "line": "spur-locust-spring-colliery",
+   "at": [
+    -76.430846,
+    40.769854
+   ],
+   "end": "end",
+   "joins": "reading-ashland-gordon-locust-gap",
+   "kind": "junction",
+   "checked": [
+    "usgs-mount-carmel-1947-24k"
+   ],
+   "note": "The 1947 sheet draws the colliery track continuing east along the south side of the creek below Locust Gap and merging into the Reading line; traced from that sheet."
+  },
+  {
+   "line": "spur-locust-summit-central-breaker",
+   "at": [
+    -76.420858,
+    40.771225
+   ],
+   "end": "end",
+   "joins": "reading-ashland-gordon-locust-gap",
+   "kind": "junction",
+   "checked": [
+    "usgs-mount-carmel-1947-24k"
+   ],
+   "note": "The 1947 sheet draws the breaker yard at Locust Summit narrowing west into the Reading main line; the north edge track of the yard is traced from that sheet to the throat."
+  },
+  {
+   "line": "spur-girard-mammoth-colliery",
+   "at": [
+    -76.263544,
+    40.816778
+   ],
+   "end": "end",
+   "joins": "lv-delano-shenandoah-raven-run",
+   "kind": "junction",
+   "checked": [
+    "usgs-ashland-1947-24k"
+   ],
+   "note": "The 1947 sheet draws this track running north from the colliery and joining the Lehigh Valley line; traced from that sheet."
+  },
+  {
+   "line": "spur-st-nicholas-breaker",
+   "at": [
+    -76.1779023,
+    40.8034118
+   ],
+   "end": "end",
+   "joins": "reading-east-mahanoy-jct-st-nicholas",
+   "kind": "junction",
+   "checked": [
+    "usgs-shenandoah-1950-24k"
+   ],
+   "note": "OpenStreetMap track carries the breaker siding south into the Reading yard at St. Nicholas; the 1950 sheet draws the track continuous here."
+  },
+  {
+   "line": "spur-sterling-colliery",
+   "at": [
+    -76.56817,
+    40.77836
+   ],
+   "end": "end",
+   "joins": "branch-shamokin-burnside",
+   "kind": "junction",
+   "checked": [
+    "usgs-shamokin-1943-62k"
+   ],
+   "note": "The 1943 sheet draws the track up the run curving north into the end of the track from Shamokin here; traced from that sheet."
+  },
+  {
+   "line": "spur-burnside-colliery",
+   "at": [
+    -76.56817,
+    40.77836
+   ],
+   "end": "end",
+   "joins": "branch-shamokin-burnside",
+   "kind": "junction",
+   "checked": [
+    "usgs-shamokin-1943-62k"
+   ],
+   "note": "The 1943 sheet draws the track toward Burnside meeting the end of the track from Shamokin here; traced from that sheet."
+  }
+ ]
+}

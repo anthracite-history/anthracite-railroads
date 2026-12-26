@@ -1,0 +1,339 @@
+{
+ "about": "Every map sheet or dataset that geometry was taken from. Features point here with located.sheet. 'georef' records how the sheet was lined up with the modern map.",
+ "sheets": {
+  "usgs-shenandoah-1950-24k": {
+   "title": "USGS Shenandoah, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1950,
+   "scale": 24000,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Shenandoah_221916_1950_24000_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand; OpenStreetMap track drawn from modern imagery falls on its railroad symbols.",
+   "rms_m": null
+  },
+  "usgs-mount-carmel-1947-24k": {
+   "title": "USGS Mount Carmel, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1947,
+   "scale": 24000,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Mt%20Carmel_171657_1947_24000_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand; OpenStreetMap track drawn from modern imagery falls on its railroad symbols.",
+   "rms_m": null
+  },
+  "pamma-bmsa-4614-001": {
+   "title": "Geologic map BMSA_4614-001",
+   "publisher": "Pennsylvania Mine Map Atlas (Penn State / PA DEP)",
+   "year": 1890,
+   "year_approx": true,
+   "scale": null,
+   "url": "https://www.minemaps.psu.edu/",
+   "georef": "Traced for the collieries site; how the scan was lined up was not recorded. The traces could only partly be compared with the 1940s USGS sheets, because several of these collieries were gone by then.",
+   "rms_m": null
+  },
+  "usgs-mahanoy-1893-62k": {
+   "title": "USGS Mahanoy, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1893,
+   "scale": 62500,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Mahanoy_170176_1893_62500_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-catawissa-1894-62k": {
+   "title": "USGS Catawissa, PA quadrangle (surveyed 1889)",
+   "publisher": "U.S. Geological Survey",
+   "year": 1894,
+   "scale": 62500,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Catawissa_169862_1894_62500_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-shamokin-1893-62k": {
+   "title": "USGS Shamokin, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1893,
+   "scale": 62500,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Shamokin_170003_1893_62500_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-ashland-1947-24k": {
+   "title": "USGS Ashland, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1947,
+   "scale": 24000,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Ashland_168021_1947_24000_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand; OpenStreetMap track drawn from modern imagery falls on its railroad symbols.",
+   "rms_m": null
+  },
+  "usgs-pine-grove-1892-62k": {
+   "title": "USGS Pine Grove, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1892,
+   "scale": 62500,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Pine%20Grove_169944_1892_62500_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-mount-carmel-1955-24k": {
+   "title": "USGS Mount Carmel, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1955,
+   "scale": 24000,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Mount%20Carmel_171586_1955_24000_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand; OpenStreetMap track drawn from modern imagery falls on its railroad symbols.",
+   "rms_m": null
+  },
+  "usgs-mount-carmel-1977-24k": {
+   "title": "USGS Mount Carmel, PA orthophotoquad",
+   "publisher": "U.S. Geological Survey",
+   "year": 1977,
+   "scale": 24000,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Mount%20Carmel_171590_1977_24000_geo.tif",
+   "georef": "USGS GeoTIFF used as published (Lambert conformal conic projection, NAD27), read with tools/sheetlib.py. This edition is an orthophotoquad: an aerial photograph with a few labels and no railroad symbols.",
+   "rms_m": null
+  },
+  "usgs-ashland-1976-24k": {
+   "title": "USGS Ashland, PA orthophotoquad",
+   "publisher": "U.S. Geological Survey",
+   "year": 1976,
+   "scale": 24000,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Ashland_168026_1976_24000_geo.tif",
+   "georef": "USGS GeoTIFF used as published (Lambert conformal conic projection, NAD27), read with tools/sheetlib.py. This edition is an orthophotoquad: an aerial photograph with a few labels and no railroad symbols.",
+   "rms_m": null
+  },
+  "usgs-pottsville-1891-62k": {
+   "title": "USGS Pottsville, PA quadrangle (surveyed 1889)",
+   "publisher": "U.S. Geological Survey",
+   "year": 1891,
+   "scale": 62500,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Pottsville_169963_1891_62500_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-hazleton-1893-62k": {
+   "title": "USGS Hazleton, PA quadrangle (surveyed 1889)",
+   "publisher": "U.S. Geological Survey",
+   "year": 1893,
+   "scale": 62500,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Hazleton_167855_1893_62500_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-hamburg-1909-62k": {
+   "title": "USGS Hamburg, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1909,
+   "scale": 62500,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Hamburg_170710_1909_62500_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-mauch-chunk-1922-62k": {
+   "title": "USGS Mauch Chunk, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1922,
+   "scale": 62500,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Mauch%20Chunk_171125_1922_62500_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-wilkes-barre-1894-62k": {
+   "title": "USGS Wilkes-Barre, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1894,
+   "scale": 62500,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Wilkes-Barre_170098_1894_62500_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-pittston-1893-62k": {
+   "title": "USGS Pittston, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1893,
+   "scale": 62500,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Pittston_169953_1893_62500_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-scranton-1893-62k": {
+   "title": "USGS Scranton, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1893,
+   "scale": 62500,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Scranton_462065_1893_62500_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-dundaff-1892-62k": {
+   "title": "USGS Dundaff, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1892,
+   "scale": 62500,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Dundaff_167741_1892_62500_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-shickshinny-1894-62k": {
+   "title": "USGS Shickshinny, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1894,
+   "scale": 62500,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Shickshinny_170012_1894_62500_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-ariel-1928-62k": {
+   "title": "USGS Ariel, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1928,
+   "scale": 62500,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Ariel_168017_1928_62500_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-shamokin-1943-62k": {
+   "title": "USGS Shamokin, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1943,
+   "scale": 62500,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Shamokin_221806_1943_62500_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-lykens-1893-62k": {
+   "title": "USGS Lykens, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1893,
+   "scale": 62500,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Lykens_170169_1893_62500_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-shamokin-1969-24k": {
+   "title": "USGS Shamokin, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1969,
+   "scale": 24000,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Shamokin_221811_1969_24000_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-delano-1949-24k": {
+   "title": "USGS Delano, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1949,
+   "scale": 24000,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Delano_170473_1949_24000_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "esri-world-imagery": {
+   "title": "Esri World Imagery (satellite and aerial photographs, viewed 2026-11-14)",
+   "publisher": "Esri, Maxar, Earthstar Geographics",
+   "year": 2026,
+   "scale": null,
+   "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+   "georef": "Web Mercator tiles as served. Used only to look at gaps; no geometry is taken from it.",
+   "rms_m": null
+  },
+  "usgs-auburn-1945-24k": {
+   "title": "USGS Auburn, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1945,
+   "scale": 24000,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Auburn_168035_1945_24000_geo.tif",
+   "georef": "USGS GeoTIFF used as published, read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-pine-grove-1954-24k": {
+   "title": "USGS Pine Grove, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1954,
+   "scale": 24000,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Pine%20Grove_221393_1954_24000_geo.tif",
+   "georef": "USGS GeoTIFF used as published, read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-nesquehoning-1948-24k": {
+   "title": "USGS Nesquehoning, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1948,
+   "scale": 24000,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Nesquehoning_171720_1948_24000_geo.tif",
+   "georef": "USGS GeoTIFF used as published, read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-hazleton-1947-24k": {
+   "title": "USGS Hazleton, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1947,
+   "scale": 24000,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Hazleton_171944_1947_24000_geo.tif",
+   "georef": "USGS GeoTIFF used as published, read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-nanticoke-1954-24k": {
+   "title": "USGS Nanticoke, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1954,
+   "scale": 24000,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Nanticoke_171691_1954_24000_geo.tif",
+   "georef": "USGS GeoTIFF used as published, read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-kingston-1946-24k": {
+   "title": "USGS Kingston, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1946,
+   "scale": 24000,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Kingston_170940_1946_24000_geo.tif",
+   "georef": "USGS GeoTIFF used as published, read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-pottsville-1944-24k": {
+   "title": "USGS Pottsville, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1944,
+   "scale": 24000,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Pottsville_221502_1944_24000_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-pittston-1947-24k": {
+   "title": "USGS Pittston, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1947,
+   "scale": 24000,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Pittston_221437_1947_24000_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-avoca-1946-24k": {
+   "title": "USGS Avoca, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1946,
+   "scale": 24000,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Avoca_168053_1946_24000_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  },
+  "usgs-scranton-1947-24k": {
+   "title": "USGS Scranton, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1947,
+   "scale": 24000,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Scranton_221788_1947_24000_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand. This print carries later photo-revisions overprinted in purple.",
+   "rms_m": null
+  },
+  "usgs-wilkes-barre-east-1947-24k": {
+   "title": "USGS Wilkes-Barre East, PA quadrangle",
+   "publisher": "U.S. Geological Survey",
+   "year": 1947,
+   "scale": 24000,
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Wilkes-Barre%20East_222539_1947_24000_geo.tif",
+   "georef": "USGS GeoTIFF used as published (polyconic projection, NAD27), read with tools/sheetlib.py. Not re-fitted by hand.",
+   "rms_m": null
+  }
+ }
+}

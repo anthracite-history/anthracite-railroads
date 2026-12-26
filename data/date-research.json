@@ -1,0 +1,232 @@
+{
+ "about": "Opening and abandonment years found by date research (2026-11-14), applied to data/lines.geojson by tools/apply_dates.py after the build scripts. 'grade' says how firm each year is: 'primary' = ICC valuation report or Federal Register notice; 'lead' = Wikipedia or a historical-society chronology, not yet checked against a primary source; 'latest' = the source only says the line was gone by this year.",
+ "sources": {
+  "icc-lv": {
+   "title": "Interstate Commerce Commission, Valuation Reports, vol. 34, Lehigh Valley Railroad (development table, as transcribed by WikiProject Trains)",
+   "url": "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Lehigh_Valley_Railroad"
+  },
+  "icc-prr": {
+   "title": "Interstate Commerce Commission, Valuation Reports, vol. 22, Pennsylvania Railroad (development table, as transcribed by WikiProject Trains)",
+   "url": "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Pennsylvania_Railroad"
+  },
+  "icc-pr": {
+   "title": "Interstate Commerce Commission, Valuation Reports, vol. 32, Philadelphia and Reading Railway (corporate history and development tables, as transcribed by WikiProject Trains)",
+   "url": "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Philadelphia_and_Reading_Railway"
+  },
+  "icc-dlw": {
+   "title": "Interstate Commerce Commission, Valuation Reports, vol. 39, Delaware, Lackawanna and Western Railroad (development table, as transcribed by WikiProject Trains)",
+   "url": "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Delaware,_Lackawanna_and_Western_Railroad"
+  },
+  "fr-1982-04-21": {
+   "title": "Federal Register, vol. 47, no. 77, April 21, 1982, p. 17132: \"Conrail Abandonment Between Mill Creek Junction and St. Clair, PA\" (ICC Docket AB-167, Sub-No. 111N)",
+   "url": "https://www.govinfo.gov/content/pkg/FR-1982-04-21/pdf/FR-1982-04-21.pdf"
+  },
+  "baer-1947": {
+   "title": "Christopher T. Baer, \"A General Chronology of the Pennsylvania Railroad Company, its Predecessors and Successors\", 1947 (PRR Technical & Historical Society; lead only, citing the PRR Board minutes and Railway Age)",
+   "url": "http://www.prrths.com/newprr_files/Hagley/PRR1947.pdf"
+  },
+  "wp-lm": {
+   "title": "Wikipedia, \"Lehigh and Mahanoy Railroad\", which cites Thomas T. Taber III, Railroads of Pennsylvania Encyclopedia and Atlas (1987) (lead only)",
+   "url": "https://en.wikipedia.org/wiki/Lehigh_and_Mahanoy_Railroad"
+  },
+  "wp-lt": {
+   "title": "Wikipedia, \"Lebanon and Tremont Branch\" (used for the later history and cut-backs; not yet checked against a primary source)",
+   "url": "https://en.wikipedia.org/wiki/Lebanon_and_Tremont_Branch"
+  },
+  "wp-pny": {
+   "title": "Wikipedia, \"Pennsylvania and New York Canal and Railroad\" (lead only)",
+   "url": "https://en.wikipedia.org/wiki/Pennsylvania_and_New_York_Canal_and_Railroad"
+  },
+  "mj-1855-11-10": {
+   "title": "The Miners' Journal, and Pottsville General Advertiser, November 10, 1855, p. 4 (Pennsylvania Newspaper Archive, Penn State)",
+   "url": "https://panewsarchive.psu.edu/lccn/sn84026251/1855-11-10/ed-1/seq-4/"
+  }
+ },
+ "lines": [
+  {
+   "line": "dlw-bloomsburg-kingston-shickshinny",
+   "opened": 1857,
+   "grade": "primary",
+   "sources": [
+    "icc-dlw"
+   ],
+   "drop": [
+    "Its opening year has not been found yet (the company began operating in 1856 and reached Northumberland by the time the DL&W took it over in 1873). "
+   ],
+   "add": "The ICC valuation dates the Lackawanna & Bloomsburg's line from Kingston to Rupert to 1857 (Scranton to Kingston 1854-1856, Rupert to Northumberland 1858-1859), so this stretch is shown from 1857."
+  },
+  {
+   "line": "lebanon-tremont-pine-grove-lorberry",
+   "opened": 1830,
+   "abandoned": 1978,
+   "grade": "primary (opening); latest (abandonment)",
+   "sources": [
+    "icc-pr"
+   ],
+   "drop": [
+    "Its opening year has not been found. ",
+    "; no exact year is set here"
+   ],
+   "add": "The ICC valuation says the Union Canal Company's railroad, about 4 miles from the canal basin at Pine Grove to a junction with the Swatara Railroad, was built some time in 1830; it is shown from 1830. The abandonment year shown, 1978, is the latest it can be: Wikipedia says only that this part was gone before 1978."
+  },
+  {
+   "line": "lebanon-tremont-lorberry-tremont",
+   "opened": 1851,
+   "abandoned": 1981,
+   "grade": "primary (opening, end of a range); latest (abandonment)",
+   "sources": [
+    "icc-pr"
+   ],
+   "add": "The ICC valuation dates the Swatara Railroad, Lorberry Junction to Williams Valley Junction (16.90 miles, through Tremont), to 1842-1851. It does not say which part opened first, so this stretch is shown from 1851, the year the whole line was finished. The abandonment year shown, 1981, is the latest it can be: Wikipedia says only that the rest of the Lebanon & Tremont was gone before 1981.",
+   "drop": [
+    "; no exact year is set here"
+   ]
+  },
+  {
+   "line": "lv-delano-mahanoy-city",
+   "opened": 1863,
+   "grade": "primary",
+   "sources": [
+    "icc-lv",
+    "wp-lm"
+   ],
+   "add": "The ICC valuation lists the Lehigh & Mahanoy's line from Pine Junction to Mahanoy City as built in 1862-1863; it is shown from 1863. Pine Junction is taken to be the junction at the Delano end of this line; that match has not been confirmed on a map. Wikipedia (citing Taber) instead dates a branch from Park Place to Mahanoy City to 1865, and Heydinger dates a 2.5-mile branch to Mahanoy City to September 1, 1862."
+  },
+  {
+   "line": "lv-hazleton-audenried-delano",
+   "opened": 1887,
+   "grade": "primary",
+   "sources": [
+    "icc-lv"
+   ],
+   "add": "The ICC valuation lists the Lehigh Valley's line from Hazleton to Laurel Junction (12.05 miles) as built in 1887; this line is taken to be the part of it mapped so far, and is shown from 1887."
+  },
+  {
+   "line": "lv-hazleton-west-hazleton",
+   "opened": 1871,
+   "grade": "primary",
+   "sources": [
+    "icc-lv"
+   ],
+   "add": "The ICC valuation lists the Lehigh Valley's line from Locust Junction to Tomhicken (8.84 miles) as built in 1871. This line and the one from West Hazleton to Tomhicken (about 7 miles together) are taken to be that line, and are shown from 1871; where Locust Junction was has not been confirmed on a map."
+  },
+  {
+   "line": "lv-west-hazleton-tomhicken",
+   "opened": 1871,
+   "grade": "primary",
+   "sources": [
+    "icc-lv"
+   ],
+   "drop": [
+    "Opening year and builder not found yet, so the line is shown for every year until they are. "
+   ],
+   "add": "The ICC valuation lists the Lehigh Valley's line from Locust Junction to Tomhicken (8.84 miles) as built in 1871, and this line is shown from 1871; where Locust Junction was has not been confirmed on a map."
+  },
+  {
+   "line": "lv-raven-run-centralia-mount-carmel",
+   "opened": 1865,
+   "grade": "lead",
+   "sources": [
+    "wp-lm"
+   ],
+   "add": "Wikipedia (citing Taber) says the Lehigh & Mahanoy finished the line from Raven Run to Centralia in 1865 and reached Mount Carmel in 1866; the ICC valuation dates Barry Junction to Mount Carmel to 1864-1865. It is shown from 1865."
+  },
+  {
+   "line": "lv-pittston-falls",
+   "opened": 1867,
+   "grade": "lead",
+   "sources": [
+    "wp-pny"
+   ],
+   "drop": [
+    "Its opening year has not been found yet. "
+   ],
+   "add": "Wikipedia says the Pennsylvania & New York's line from Wilkes-Barre to Waverly was finished in 1867; it is shown from 1867 until this is checked against a primary source."
+  },
+  {
+   "line": "prr-minersville-branch",
+   "opened": 1892,
+   "grade": "primary",
+   "sources": [
+    "icc-prr"
+   ],
+   "drop": [
+    "Its builder and opening year have not been found yet. "
+   ],
+   "add": "The ICC valuation lists it among the lines built by the Pennsylvania Schuylkill Valley Railroad: \"Pottsville to Primrose, Pa., 1892\", 7.49 miles. Primrose is just west of Minersville, so this line is shown from 1892."
+  },
+  {
+   "line": "prr-frackville-shenandoah",
+   "abandoned": 1947,
+   "grade": "lead",
+   "sources": [
+    "baer-1947"
+   ],
+   "drop": [
+    "It is abandoned; the year has not been found yet."
+   ],
+   "add": "Baer's PRR chronology says the PRR Board approved retiring the Shenandoah Branch and Gilberton Branch, Frackville to Shenandoah, in February 1947, and Railway Age reported the line abandoned that year; it is shown until 1947. The Reading's Bear Run Branch, opened in 1951 from the top of Broad Mountain near Frackville, is a separate line not mapped yet."
+  },
+  {
+   "line": "reading-mill-creek-port-carbon-st-clair",
+   "abandoned": 1982,
+   "grade": "primary",
+   "sources": [
+    "fr-1982-04-21"
+   ],
+   "owners": [
+    {
+     "railroad": "reading",
+     "from": 1861,
+     "to": 1976
+    },
+    {
+     "railroad": "conrail",
+     "from": 1976,
+     "to": 1982,
+     "note": "Conveyed to Conrail with the rest of the Reading on April 1, 1976."
+    }
+   ],
+   "add": "A Federal Register notice of April 21, 1982 says the ICC certified Conrail to abandon its line between Mill Creek Junction and St. Clair, Schuylkill County, 2.6 miles, effective March 15, 1982. This line is shown until 1982; whether its short stretch north of St. Clair went at the same time or earlier has not been found.",
+   "drop": [
+    " It is abandoned; the year has not been found yet."
+   ]
+  },
+  {
+   "line": "reading-brookside-branch-good-spring-brookside",
+   "abandoned": 1973,
+   "grade": "lead",
+   "sources": [],
+   "drop": [
+    "Wikipedia (Lebanon and Tremont Branch) says the line was cut back from Brookside to Keffers in 1971 and to Good Spring by 1973; since the split point here has not been matched to those places exactly, no abandonment year is set."
+   ],
+   "add": "Wikipedia (Lebanon and Tremont Branch) says the line was cut back from Brookside to Keffers in 1971 and to Good Spring by 1973. This stretch ends at Good Spring, so it is shown until 1973."
+  },
+  {
+   "line": "lv-delano-shenandoah-raven-run",
+   "abandoned": 1976,
+   "grade": "latest",
+   "sources": [],
+   "drop": [
+    "where Gerhards was has not been pinned down, so no abandonment year is set yet."
+   ],
+   "add": "where Gerhards was has not been pinned down. The abandonment year shown, 1976, is the latest it can be."
+  },
+  {
+   "line": "reading-mount-eagle-branch",
+   "grade": "lead",
+   "sources": [
+    "mj-1855-11-10"
+   ],
+   "add": "A Miners' Journal advertisement of November 1855 says the Rausch Creek Branch of the Tremont & Mount Eagle Railroad was \"about being constructed\", so the line was being built in the mid-1850s; no opening year is set yet."
+  },
+  {
+   "line": "spur-locust-gap-enterprise-prr",
+   "grade": "lead",
+   "sources": [
+    "icc-pr"
+   ],
+   "add": "The ICC valuation of the Reading lists a 0.84-mile line built by the Locust Gap Improvement Company from Locust Gap to a point south of Enterprise Junction in 1855-1860. It may be this track, but OpenStreetMap tags this one as Pennsylvania track, so the date is not applied."
+  }
+ ]
+}

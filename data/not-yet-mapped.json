@@ -1,0 +1,374 @@
+{
+ "about": "Lines and places that are known to have existed but can't be located from a named map yet, or haven't been traced yet. Nothing here is drawn on the map. 'leads' are places to look, not sources.",
+ "items": [
+  {
+   "name": "Pennsylvania: through the middle of Shamokin (about 1 km between the two mapped Pennsylvania lines)",
+   "railroad": "prr",
+   "field": "Western Middle",
+   "why": "OpenStreetMap's ways here are tagged partly as Reading, and the 1893 sheet is too small in scale to tell the two railroads apart in town.",
+   "leads": [
+    "USGS Shamokin 1:24,000, 1969",
+    "PennDOT: Shamokin Valley Railroad, Henderson Junction"
+   ]
+  },
+  {
+   "name": "Both railroads from Snydertown west to Sunbury, and the Reading from Trevorton to the Susquehanna",
+   "railroad": "unknown",
+   "field": "Outlet",
+   "why": "Mapped only to the west edge of the 1893 Shamokin sheet (76.75 W). The next sheet west has not been downloaded.",
+   "leads": [
+    "USGS Sunbury 1:62,500",
+    "OSM ways 11992393, 1154573667, 440463216"
+   ]
+  },
+  {
+   "name": "Pennsylvania: Mount Carmel, east of the borough",
+   "railroad": "prr",
+   "field": "Western Middle",
+   "why": "OpenStreetMap ways 1359721417 and 1359721413 run east along the creek, but neither the 1894 nor the 1947 sheet draws a railroad there, so they were not used.",
+   "leads": [
+    "USGS Catawissa 1:62,500, 1894",
+    "USGS Mount Carmel 1:24,000, 1955"
+   ]
+  },
+  {
+   "name": "Where Lehigh Valley and Pennsylvania track met at Mount Carmel",
+   "railroad": "unknown",
+   "field": "Western Middle",
+   "why": "The two mapped lines are split where the 1947 sheet's 'Lehigh' track begins, which is a working guess, not a property line.",
+   "leads": [
+    "ICC valuation maps",
+    "Lehigh Valley annual reports (Lehigh University digital collections)"
+   ]
+  },
+  {
+   "name": "Abandonment years for the lines marked abandoned",
+   "railroad": "unknown",
+   "field": "Western Middle",
+   "why": "No source read so far gives them. The 1:24,000 sheets of 1947-1976 would at least bracket each one.",
+   "leads": [
+    "ICC and STB abandonment notices in the Federal Register",
+    "USGS 1:24,000 sheets, 1947-1976"
+   ]
+  },
+  {
+   "name": "Mill Creek trail south of Frackville",
+   "railroad": "reading",
+   "field": "Western Middle",
+   "why": "OpenStreetMap maps the old Reading line there as a cycle path; needs a trail source before it is marked as a rail-trail.",
+   "leads": [
+    "Schuylkill River Greenways",
+    "TrailLink"
+   ]
+  },
+  {
+   "name": "Pennsylvania: Schuylkill Branch between Mount Carbon and Schuylkill Haven (about 2.9 km)",
+   "railroad": "prr",
+   "field": "Southern",
+   "why": "Missing from OpenStreetMap; the rest of the line is mapped with this stretch left as a gap.",
+   "leads": [
+    "USGS Pottsville 1:62,500, 1891",
+    "USGS Pottsville 1:24,000, 1944"
+   ]
+  },
+  {
+   "name": "Mauch Chunk Switchback: three short gaps in the Down Track (about 300 to 800 m)",
+   "railroad": "lcn",
+   "field": "Southern",
+   "why": "OpenStreetMap's trail ways don't join there; the sheet scale (1:62,500) is too coarse to trace them reliably.",
+   "leads": [
+    "USGS Nesquehoning 1:24,000",
+    "Switchback Gravity Railroad Foundation maps (lead only)"
+   ]
+  },
+  {
+   "name": "Panther Creek lines: Tamaqua to Coaldale, Lansford and Summit Hill, and the Hauto Tunnel branch",
+   "railroad": "unknown",
+   "field": "Southern",
+   "why": "Not done in the first Southern pass. OpenStreetMap tags parts as Lehigh & New England; the 1893 sheet needs to be read to sort out the CNJ, LC&N and L&NE tracks.",
+   "leads": [
+    "USGS Hazleton 1:62,500, 1893",
+    "Heydinger, R&LHS Bulletin 110"
+   ]
+  },
+  {
+   "name": "Lehigh & New England main line, Lehigh Valley Pottsville Branch, and the Lehigh River lines at Jim Thorpe",
+   "railroad": "unknown",
+   "field": "Southern",
+   "why": "Not done in the first Southern pass.",
+   "leads": [
+    "OSM ways tagged L&NE and LV",
+    "USGS Mauch Chunk 1:62,500, 1922"
+   ]
+  },
+  {
+   "name": "Williams Valley, Lykens Valley and the Brookside, Lorberry and Good Spring branches",
+   "railroad": "reading",
+   "field": "Southern",
+   "why": "Not done in the first Southern pass.",
+   "leads": [
+    "USGS Lykens 1:62,500, 1893",
+    "USGS Pine Grove 1:62,500, 1892"
+   ]
+  },
+  {
+   "name": "Hazleton Railroad mountain-top line above Weatherly to Penn Haven (about 1852)",
+   "railroad": "lv",
+   "field": "Eastern Middle",
+   "why": "OpenStreetMap has a way for it (96778998), but the 1893 Hazleton sheet draws no railroad there, so the shape can't be checked against a named map.",
+   "leads": [
+    "Heydinger, R&LHS Bulletin 109",
+    "USGS Weatherly 1:24,000"
+   ]
+  },
+  {
+   "name": "Delaware, Susquehanna & Schuylkill Railroad (opened February 15, 1892)",
+   "railroad": "lv",
+   "field": "Eastern Middle",
+   "why": "Built after the 1889 survey of the Hazleton sheet, and OpenStreetMap marks much of it as a rough alignment; needs a later sheet.",
+   "leads": [
+    "USGS Hazleton and Freeland 1:24,000 sheets, 1940s",
+    "Heydinger, R&LHS Bulletin 108"
+   ]
+  },
+  {
+   "name": "Tamaqua, Hazleton & Northern (Reading, 1891-92) and the CNJ Tresckow line",
+   "railroad": "unknown",
+   "field": "Eastern Middle",
+   "why": "The T.H.&N. postdates the 1889 survey; OpenStreetMap's Tresckow line only partly matches the track drawn in 1893.",
+   "leads": [
+    "USGS Delano 1:24,000, 1949 (downloaded)",
+    "Heydinger, R&LHS Bulletins 108 and 110"
+   ]
+  },
+  {
+   "name": "Wilkes-Barre & Hazleton Railway (third-rail interurban, 1903-1933)",
+   "railroad": "trolley",
+   "field": "Eastern Middle",
+   "why": "Opened after the 1893 sheet; needs the 1:24,000 Conyngham and Wilkes-Barre sheets to check OpenStreetMap ways 150582775 and 150582785.",
+   "leads": [
+    "USGS Conyngham 1:24,000, 1949",
+    "Wikipedia: Wilkes-Barre and Hazleton Railway (lead)"
+   ]
+  },
+  {
+   "name": "Freeland, Jeddo, Drifton, Eckley and Hays Creek branches; Lehigh Valley lines into Penn Haven",
+   "railroad": "unknown",
+   "field": "Eastern Middle",
+   "why": "Branches, left for stage 3.",
+   "leads": [
+    "USGS Hazleton 1:62,500, 1893"
+   ]
+  },
+  {
+   "name": "Delaware & Hudson: Wilkes-Barre to Pittston and Scranton",
+   "railroad": "dh",
+   "field": "Northern",
+   "why": "OpenStreetMap tags today's track as D&H, but on the 1893 sheet it follows a line labelled Lehigh & Susquehanna Division of the CNJ; the D&H ran over the L&S from 1886. Who built which track needs sorting out first.",
+   "leads": [
+    "USGS Pittston 1:62,500, 1893",
+    "Wikipedia: Delaware and Hudson Railway (lead)"
+   ]
+  },
+  {
+   "name": "Lehigh Valley: White Haven to Mountain Top, Wilkes-Barre and Pittston (1867)",
+   "railroad": "lv",
+   "field": "Northern",
+   "why": "Several parallel LV and CNJ lines climb the mountain; OpenStreetMap's operator tags and the 1894 sheet's labels don't line up well enough to assign them yet.",
+   "leads": [
+    "USGS Wilkes-Barre 1:62,500, 1894",
+    "ICC valuation, Lehigh Valley (White Haven to Wilkes-Barre, 1867)"
+   ]
+  },
+  {
+   "name": "Erie: Wyoming Division east of Lake Ariel to Hawley",
+   "railroad": "erie",
+   "field": "Northern",
+   "why": "The line from Lake Ariel to Dunmore, Scranton and Pittston is mapped. East of the 1928 Ariel sheet it has not been checked against a sheet yet.",
+   "leads": [
+    "USGS Hawley 1:62,500 or 1:24,000 sheet",
+    "OpenStreetMap Wyoming Branch ways"
+   ]
+  },
+  {
+   "name": "Delaware & Hudson Gravity Railroad, Carbondale to Honesdale (1829-1899)",
+   "railroad": "dh",
+   "field": "Northern",
+   "why": "OpenStreetMap's D&H 'Honesdale Branch' pieces mix the gravity planes with the later steam line; needs tracing plane by plane from the 1892 Dundaff and Honesdale sheets.",
+   "leads": [
+    "USGS Dundaff and Honesdale 1:62,500, 1892 (downloaded)",
+    "Wikipedia: Delaware and Hudson Gravity Railroad (lead)"
+   ]
+  },
+  {
+   "name": "New York, Ontario & Western: Scranton Division (1890)",
+   "railroad": "nyow",
+   "field": "Northern",
+   "why": "OpenStreetMap has it in 22 short pieces. Drawn over the 1893 Scranton sheet, the piece through Peckville and Olyphant follows the drawn \"N.Y.O.&W.\" line, but around Providence and Hyde Park the pieces run 100 m or more off any drawn railroad, so it needs the 1940s 1:24,000 sheets before it is used.",
+   "leads": [
+    "USGS Scranton 1:24,000, 1947 (downloaded)",
+    "ICC valuation, NYO&W (Ontario, Carbondale & Scranton leased June 1, 1890)",
+    "Wikipedia: New York, Ontario and Western Railway (Scranton Division built 1890, last train March 29, 1957)"
+   ]
+  },
+  {
+   "name": "Other Northern field trolley lines",
+   "railroad": "trolley",
+   "field": "Northern",
+   "why": "The Laurel Line is mapped. The street-running trolley lines of Scranton, Wilkes-Barre and the valley towns are not, and OpenStreetMap has little of them.",
+   "leads": [
+    "USGS Scranton, Wilkes-Barre and Pittston 1:24,000 sheets, 1940s (downloaded)",
+    "Wilkes-Barre and Wyoming Valley Traction Company ways in OpenStreetMap"
+   ]
+  },
+  {
+   "name": "Western Middle branches that didn't match the 1890s sheets: Lehigh Valley 'Mahanoy City Loop', the line through Montana (possibly the 1892 Midvalley No. 2 branch), and the PRR Lancaster Branch",
+   "railroad": "unknown",
+   "field": "Western Middle",
+   "why": "OpenStreetMap has them, but drawn over the 1893-1894 sheets they don't follow a drawn railroad; they may postdate the 1889 survey.",
+   "leads": [
+    "USGS Shenandoah and Ashland 1:24,000 sheets, 1947-1950 (downloaded)"
+   ]
+  },
+  {
+   "name": "More colliery spurs",
+   "railroad": "unknown",
+   "field": "Western Middle",
+   "why": "Only the 32 collieries traced for the collieries site have spurs so far.",
+   "leads": [
+    "PA Mine Map Atlas",
+    "USGS 1:24,000 sheets, 1940s"
+   ]
+  },
+  {
+   "name": "Not joined to a mapped line: Reading: Shenandoah to William Penn and Lost Creek",
+   "railroad": "reading",
+   "field": "Western Middle",
+   "why": "Its traced shape ends more than 75 m from any mapped main line or connected branch, so it is kept off the map until the track joining it is traced from a named map. Its id was reading-shenandoah-lost-creek.",
+   "leads": [
+    "OpenStreetMap railway ways (© OpenStreetMap contributors, ODbL), downloaded 2026-11-11",
+    "USGS Mahanoy, PA 1:62,500 quadrangle, 1893"
+   ]
+  },
+  {
+   "name": "Not joined to a mapped line: Continental Colliery spur",
+   "railroad": "unknown",
+   "field": "Western Middle",
+   "why": "No junction with a mapped line has been seen on a named map for it (being near a line is not enough), so it is kept off the map until one is checked and recorded in data/junctions.json. Its id was spur-continental-colliery.",
+   "leads": [
+    "USGS Ashland, PA 1:24,000 quadrangle, 1947",
+    "Anthracite Collieries of Pennsylvania (spur traces in data/railroads.geojson)"
+   ]
+  },
+  {
+   "name": "Not joined to a mapped line: Ellangowan Colliery spur",
+   "railroad": "unknown",
+   "field": "Western Middle",
+   "why": "No junction with a mapped line has been seen on a named map for it (being near a line is not enough), so it is kept off the map until one is checked and recorded in data/junctions.json. Its id was spur-ellangowan-colliery.",
+   "leads": [
+    "USGS Shenandoah, PA 1:24,000 quadrangle, 1950",
+    "Anthracite Collieries of Pennsylvania (spur traces in data/railroads.geojson)"
+   ]
+  },
+  {
+   "name": "Not joined to a mapped line: Enterprise Colliery spur",
+   "railroad": "unknown",
+   "field": "Western Middle",
+   "why": "No junction with a mapped line has been seen on a named map for it (being near a line is not enough), so it is kept off the map until one is checked and recorded in data/junctions.json. Its id was spur-enterprise-colliery.",
+   "leads": [
+    "USGS Mount Carmel, PA 1:24,000 quadrangle, 1947",
+    "Anthracite Collieries of Pennsylvania (spur traces in data/railroads.geojson)"
+   ]
+  },
+  {
+   "name": "Not joined to a mapped line: Henry Clay Colliery spur",
+   "railroad": "unknown",
+   "field": "Western Middle",
+   "why": "No junction with a mapped line has been seen on a named map for it (being near a line is not enough), so it is kept off the map until one is checked and recorded in data/junctions.json. Its id was spur-henry-clay-colliery.",
+   "leads": [
+    "USGS Shamokin, PA 1:62,500 quadrangle, 1943",
+    "Anthracite Collieries of Pennsylvania (spur traces in data/railroads.geojson)"
+   ]
+  },
+  {
+   "name": "Not joined to a mapped line: Knickerbocker Colliery spur",
+   "railroad": "unknown",
+   "field": "Western Middle",
+   "why": "No junction with a mapped line has been seen on a named map for it (being near a line is not enough), so it is kept off the map until one is checked and recorded in data/junctions.json. Its id was spur-knickerbocker-colliery.",
+   "leads": [
+    "USGS Mahanoy, PA 1:62,500 quadrangle, 1893",
+    "Anthracite Collieries of Pennsylvania (spur traces in data/railroads.geojson)"
+   ]
+  },
+  {
+   "name": "Not joined to a mapped line: Maple Hill Colliery spur",
+   "railroad": "unknown",
+   "field": "Western Middle",
+   "why": "No junction with a mapped line has been seen on a named map for it (being near a line is not enough), so it is kept off the map until one is checked and recorded in data/junctions.json. Its id was spur-maple-hill-colliery.",
+   "leads": [
+    "USGS Shenandoah, PA 1:24,000 quadrangle, 1950",
+    "Anthracite Collieries of Pennsylvania (spur traces in data/railroads.geojson)"
+   ]
+  },
+  {
+   "name": "Not joined to a mapped line: North Franklin No. 1 Colliery spur",
+   "railroad": "unknown",
+   "field": "Western Middle",
+   "why": "No junction with a mapped line has been seen on a named map for it (being near a line is not enough), so it is kept off the map until one is checked and recorded in data/junctions.json. Its id was spur-north-franklin-1-colliery.",
+   "leads": [
+    "USGS Shamokin, PA 1:62,500 quadrangle, 1943",
+    "Anthracite Collieries of Pennsylvania (spur traces in data/railroads.geojson)"
+   ]
+  },
+  {
+   "name": "Not joined to a mapped line: Pennsylvania Colliery spur",
+   "railroad": "unknown",
+   "field": "Western Middle",
+   "why": "No junction with a mapped line has been seen on a named map for it (being near a line is not enough), so it is kept off the map until one is checked and recorded in data/junctions.json. Its id was spur-pennsylvania-colliery.",
+   "leads": [
+    "USGS Mount Carmel, PA 1:24,000 quadrangle, 1947",
+    "Anthracite Collieries of Pennsylvania (spur traces in data/railroads.geojson)"
+   ]
+  },
+  {
+   "name": "Not joined to a mapped line: Primrose Colliery spur",
+   "railroad": "unknown",
+   "field": "Western Middle",
+   "why": "No junction with a mapped line has been seen on a named map for it (being near a line is not enough), so it is kept off the map until one is checked and recorded in data/junctions.json. Its id was spur-primrose-colliery.",
+   "leads": [
+    "USGS Mahanoy, PA 1:62,500 quadrangle, 1893",
+    "Anthracite Collieries of Pennsylvania (spur traces in data/railroads.geojson)"
+   ]
+  },
+  {
+   "name": "Not joined to a mapped line: Reliance Colliery spur",
+   "railroad": "unknown",
+   "field": "Western Middle",
+   "why": "No junction with a mapped line has been seen on a named map for it (being near a line is not enough), so it is kept off the map until one is checked and recorded in data/junctions.json. Its id was spur-reliance-colliery.",
+   "leads": [
+    "USGS Mount Carmel, PA 1:24,000 quadrangle, 1947",
+    "Anthracite Collieries of Pennsylvania (spur traces in data/railroads.geojson)"
+   ]
+  },
+  {
+   "name": "Not joined to a mapped line: Scott Colliery spur",
+   "railroad": "unknown",
+   "field": "Western Middle",
+   "why": "No junction with a mapped line has been seen on a named map for it (being near a line is not enough), so it is kept off the map until one is checked and recorded in data/junctions.json. Its id was spur-scott-colliery.",
+   "leads": [
+    "USGS Mount Carmel, PA 1:24,000 quadrangle, 1947",
+    "Anthracite Collieries of Pennsylvania (spur traces in data/railroads.geojson)"
+   ]
+  },
+  {
+   "name": "Not joined to a mapped line: Sayre Colliery spur (1 of 2 pieces)",
+   "railroad": "unknown",
+   "field": "Western Middle",
+   "why": "No junction with a mapped line has been seen on a named map for it (being near a line is not enough), so it is kept off the map until one is checked and recorded in data/junctions.json. Its id was spur-sayre-colliery.",
+   "leads": [
+    "USGS Mount Carmel, PA 1:24,000 quadrangle, 1947",
+    "Anthracite Collieries of Pennsylvania (spur traces in data/railroads.geojson)"
+   ]
+  }
+ ]
+}

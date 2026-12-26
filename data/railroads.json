@@ -1,0 +1,32 @@
+{
+ "about": "The railroads a line can belong to. Features use these ids in owners[].railroad. 'group' sets the legend section. Colors are picked to stay apart on both the satellite and street maps.",
+ "groups": {
+  "carrier": "Anthracite railroads",
+  "coal": "Coal and canal company lines",
+  "short": "Short lines and trolleys",
+  "successor": "Successors",
+  "other": "Other"
+ },
+ "railroads": {
+  "reading":  { "name": "Philadelphia & Reading / Reading Company", "short": "Reading", "color": "#3fae5a", "group": "carrier" },
+  "lv":       { "name": "Lehigh Valley Railroad", "short": "Lehigh Valley", "color": "#e5484d", "group": "carrier" },
+  "cnj":      { "name": "Central Railroad of New Jersey (Lehigh & Susquehanna)", "short": "CNJ", "color": "#4aa8ff", "group": "carrier" },
+  "dlw":      { "name": "Delaware, Lackawanna & Western Railroad", "short": "Lackawanna", "color": "#a779e9", "group": "carrier" },
+  "dh":       { "name": "Delaware & Hudson", "short": "D&H", "color": "#f2c230", "group": "carrier" },
+  "prr":      { "name": "Pennsylvania Railroad", "short": "Pennsylvania", "color": "#c7703a", "group": "carrier" },
+  "erie":     { "name": "Erie Railroad", "short": "Erie", "color": "#22b8b0", "group": "carrier" },
+  "nyow":     { "name": "New York, Ontario & Western Railway", "short": "NYO&W", "color": "#ec6fb1", "group": "carrier" },
+  "lne":      { "name": "Lehigh & New England Railroad", "short": "L&NE", "color": "#a6d63a", "group": "carrier" },
+  "el":       { "name": "Erie Lackawanna Railway", "short": "Erie Lackawanna", "color": "#8f9bd9", "group": "carrier" },
+  "pc":       { "name": "Penn Central", "short": "Penn Central", "color": "#7fbf9f", "group": "carrier" },
+  "lcn":      { "name": "Lehigh Coal & Navigation Company", "short": "LC&N", "color": "#c9a36b", "group": "coal" },
+  "lwb":      { "name": "Lehigh & Wilkes-Barre Coal Company", "short": "L&WB Coal", "color": "#d98c8c", "group": "coal" },
+  "coal-co":  { "name": "Other coal company track", "short": "Coal company", "color": "#b8a48a", "group": "coal" },
+  "shortline":{ "name": "Short lines", "short": "Short lines", "color": "#e0e0e0", "group": "short" },
+  "trolley":  { "name": "Trolley and interurban lines", "short": "Trolleys", "color": "#7fe0f0", "group": "short" },
+  "conrail":  { "name": "Conrail", "short": "Conrail", "color": "#3d6df2", "group": "successor" },
+  "rbmn":     { "name": "Reading Blue Mountain & Northern Railroad", "short": "RBMN", "color": "#19c9a0", "group": "successor" },
+  "ns":       { "name": "Norfolk Southern Railway", "short": "Norfolk Southern", "color": "#ffffff", "group": "successor" },
+  "unknown":  { "name": "Railroad not yet identified", "short": "Not yet identified", "color": "#9a9a9a", "group": "other" }
+ }
+}

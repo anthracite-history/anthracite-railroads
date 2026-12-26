@@ -1,0 +1,911 @@
+{
+ "about": "Pieces of track added to close gaps where a line stopped short of the line it really met. Each was seen on the named sheet(s) and the satellite imagery; how = osm (OpenStreetMap ways) or traced-topo (read off the sheet). Applied by tools/close_gaps.py after the build scripts.",
+ "fills": [
+  {
+   "line": "lv-delano-mahanoy-city",
+   "end_at": [
+    -76.13592,
+    40.80282
+   ],
+   "joins": "prr-morea-new-boston-junction",
+   "how": "osm",
+   "osm": [
+    96782499
+   ],
+   "points": [
+    [
+     -76.135921,
+     40.802816
+    ],
+    [
+     -76.136228,
+     40.802542
+    ],
+    [
+     -76.137132,
+     40.801855
+    ],
+    [
+     -76.137638,
+     40.801526
+    ],
+    [
+     -76.137934,
+     40.801355
+    ]
+   ],
+   "checked": [
+    "usgs-shenandoah-1950-24k",
+    "esri-world-imagery"
+   ],
+   "note": "OpenStreetMap track joins the Lehigh Valley line to the Pennsylvania line at New Boston Junction; the satellite imagery shows the grade continuous."
+  },
+  {
+   "line": "prr-shamokin-paxinos-reed",
+   "end_at": [
+    -76.58797,
+    40.86773
+   ],
+   "joins": "reading-shamokin-reed",
+   "how": "osm",
+   "osm": [
+    96325452
+   ],
+   "points": [
+    [
+     -76.587974,
+     40.867734
+    ],
+    [
+     -76.58849,
+     40.868009
+    ],
+    [
+     -76.589042,
+     40.868185
+    ],
+    [
+     -76.589634,
+     40.868288
+    ],
+    [
+     -76.590209,
+     40.868385
+    ]
+   ],
+   "checked": [
+    "usgs-shamokin-1969-24k",
+    "esri-world-imagery"
+   ],
+   "note": "The 1969 sheet draws the Pennsylvania track continuous through here into the Reading line at Reed."
+  },
+  {
+   "line": "reading-gordon-planes",
+   "end_at": [
+    -76.34294,
+    40.7504
+   ],
+   "joins": "reading-ashland-gordon-locust-gap",
+   "how": "osm",
+   "osm": [
+    96191875
+   ],
+   "points": [
+    [
+     -76.342939,
+     40.750403
+    ],
+    [
+     -76.345138,
+     40.751024
+    ],
+    [
+     -76.345868,
+     40.751098
+    ],
+    [
+     -76.34665,
+     40.750866
+    ]
+   ],
+   "checked": [
+    "usgs-ashland-1947-24k",
+    "esri-world-imagery"
+   ],
+   "note": "At Gordon the 1947 sheet draws the line from the foot of the planes running into the wye with the main line."
+  },
+  {
+   "line": "reading-tremont-extension",
+   "end_at": [
+    -76.38708,
+    40.62498
+   ],
+   "joins": "lebanon-tremont-lorberry-tremont",
+   "how": "osm",
+   "osm": [
+    875340112,
+    875340111
+   ],
+   "points": [
+    [
+     -76.387076,
+     40.624984
+    ],
+    [
+     -76.387178,
+     40.625084
+    ],
+    [
+     -76.387434,
+     40.625349
+    ],
+    [
+     -76.38818,
+     40.62611
+    ],
+    [
+     -76.388416,
+     40.626481
+    ]
+   ],
+   "checked": [
+    "usgs-pine-grove-1954-24k",
+    "esri-world-imagery"
+   ],
+   "note": "At Tremont the 1954 sheet draws the track continuous from the Tremont Extension into the line south of town."
+  },
+  {
+   "line": "lebanon-tremont-pine-grove-lorberry",
+   "end_at": [
+    -76.39493,
+    40.55945
+   ],
+   "joins": "reading-schuylkill-susquehanna-auburn-pine-grove",
+   "how": "osm",
+   "osm": [
+    1347095379
+   ],
+   "points": [
+    [
+     -76.394933,
+     40.559448
+    ],
+    [
+     -76.394112,
+     40.55887
+    ],
+    [
+     -76.391972,
+     40.557397
+    ],
+    [
+     -76.391655,
+     40.557178
+    ],
+    [
+     -76.391497,
+     40.557073
+    ],
+    [
+     -76.388159,
+     40.554856
+    ],
+    [
+     -76.387122,
+     40.553987
+    ],
+    [
+     -76.385617,
+     40.552777
+    ]
+   ],
+   "checked": [
+    "usgs-pine-grove-1954-24k",
+    "esri-world-imagery"
+   ],
+   "note": "At Pine Grove the 1954 sheet draws the Lebanon & Tremont continuing down Swatara Creek to the Schuylkill & Susquehanna line."
+  },
+  {
+   "line": "switchback-down-track",
+   "end_at": [
+    -75.79458,
+    40.84663
+   ],
+   "joins": "switchback-down-track",
+   "how": "osm",
+   "osm": [
+    369688591
+   ],
+   "points": [
+    [
+     -75.794584,
+     40.846635
+    ],
+    [
+     -75.798812,
+     40.845565
+    ]
+   ],
+   "checked": [
+    "usgs-nesquehoning-1948-24k",
+    "esri-world-imagery"
+   ],
+   "note": "The 1948 sheet draws the old Switchback grade continuous along the creek here, where Mauch Chunk Lake now covers it."
+  },
+  {
+   "line": "lv-hazleton-weatherly",
+   "end_at": [
+    -75.98266,
+    40.9533
+   ],
+   "joins": "lv-hazleton-audenried-delano",
+   "how": "osm",
+   "osm": [
+    392694770,
+    392694771,
+    96681269
+   ],
+   "points": [
+    [
+     -75.982664,
+     40.953296
+    ],
+    [
+     -75.983186,
+     40.953191
+    ],
+    [
+     -75.983467,
+     40.95313
+    ],
+    [
+     -75.983755,
+     40.953016
+    ],
+    [
+     -75.983963,
+     40.952861
+    ],
+    [
+     -75.984114,
+     40.952702
+    ],
+    [
+     -75.98421,
+     40.952557
+    ],
+    [
+     -75.984255,
+     40.952395
+    ],
+    [
+     -75.984268,
+     40.952264
+    ],
+    [
+     -75.984247,
+     40.952098
+    ],
+    [
+     -75.984206,
+     40.951957
+    ],
+    [
+     -75.984128,
+     40.951818
+    ],
+    [
+     -75.984015,
+     40.951678
+    ],
+    [
+     -75.983863,
+     40.951539
+    ],
+    [
+     -75.983716,
+     40.951436
+    ],
+    [
+     -75.983326,
+     40.951243
+    ],
+    [
+     -75.980262,
+     40.949963
+    ],
+    [
+     -75.979709,
+     40.949717
+    ],
+    [
+     -75.979462,
+     40.949605
+    ]
+   ],
+   "checked": [
+    "usgs-hazleton-1947-24k",
+    "esri-world-imagery"
+   ],
+   "note": "In Hazleton the 1947 sheet draws the curve joining the Lehigh Valley line from Weatherly to the line to Audenried."
+  },
+  {
+   "line": "lv-new-boston-branch",
+   "end_at": [
+    -76.12772,
+    40.80105
+   ],
+   "joins": "lv-delano-mahanoy-city",
+   "how": "osm",
+   "osm": [
+    428660874
+   ],
+   "points": [
+    [
+     -76.127717,
+     40.801045
+    ],
+    [
+     -76.129053,
+     40.800663
+    ],
+    [
+     -76.130067,
+     40.800369
+    ],
+    [
+     -76.13052,
+     40.800255
+    ],
+    [
+     -76.130812,
+     40.800187
+    ],
+    [
+     -76.131032,
+     40.800154
+    ],
+    [
+     -76.131265,
+     40.80014
+    ],
+    [
+     -76.131499,
+     40.800134
+    ],
+    [
+     -76.131764,
+     40.800142
+    ],
+    [
+     -76.133851,
+     40.800337
+    ],
+    [
+     -76.134637,
+     40.800416
+    ],
+    [
+     -76.134964,
+     40.800463
+    ],
+    [
+     -76.135262,
+     40.80055
+    ],
+    [
+     -76.135393,
+     40.800603
+    ],
+    [
+     -76.135538,
+     40.800674
+    ],
+    [
+     -76.135648,
+     40.800741
+    ],
+    [
+     -76.135796,
+     40.80084
+    ],
+    [
+     -76.13593,
+     40.800964
+    ],
+    [
+     -76.136077,
+     40.801125
+    ],
+    [
+     -76.136155,
+     40.801238
+    ],
+    [
+     -76.13623,
+     40.801378
+    ],
+    [
+     -76.136292,
+     40.801531
+    ],
+    [
+     -76.136319,
+     40.801628
+    ],
+    [
+     -76.136335,
+     40.801722
+    ],
+    [
+     -76.136337,
+     40.801866
+    ],
+    [
+     -76.136321,
+     40.80204
+    ],
+    [
+     -76.136305,
+     40.802142
+    ],
+    [
+     -76.136252,
+     40.80228
+    ],
+    [
+     -76.136174,
+     40.802457
+    ],
+    [
+     -76.13608,
+     40.80259
+    ],
+    [
+     -76.135898,
+     40.802785
+    ]
+   ],
+   "checked": [
+    "esri-world-imagery"
+   ],
+   "note": "OpenStreetMap track; the satellite imagery shows the grade curving from the New Boston Branch into the Lehigh Valley line near Mahanoy City."
+  },
+  {
+   "line": "spur-shamokin-north-prr",
+   "end_at": [
+    -76.56254,
+    40.79056
+   ],
+   "joins": "spur-shamokin-west-reading",
+   "how": "osm",
+   "osm": [
+    12000633
+   ],
+   "points": [
+    [
+     -76.562541,
+     40.79056
+    ],
+    [
+     -76.561978,
+     40.789966
+    ]
+   ],
+   "checked": [
+    "usgs-shamokin-1969-24k",
+    "esri-world-imagery"
+   ],
+   "note": "The 1969 sheet draws this track continuous between the two Shamokin spurs."
+  },
+  {
+   "line": "prr-schuylkill-branch-pottsville-port-clinton",
+   "end_at": [
+    -76.12409,
+    40.63185
+   ],
+   "joins": "prr-schuylkill-branch-pottsville-port-clinton",
+   "how": "traced-topo",
+   "points": [
+    [
+     -76.12409,
+     40.63185
+    ],
+    [
+     -76.12398,
+     40.63168
+    ]
+   ],
+   "checked": [
+    "usgs-auburn-1945-24k",
+    "esri-world-imagery"
+   ],
+   "note": "The Auburn sheet draws the track straight and unbroken between the two traced ends, so they are joined."
+  },
+  {
+   "line": "prr-schuylkill-branch-pottsville-port-clinton",
+   "end_at": [
+    -76.08886,
+    40.60251
+   ],
+   "joins": "prr-schuylkill-branch-pottsville-port-clinton",
+   "how": "traced-topo",
+   "points": [
+    [
+     -76.08886,
+     40.60251
+    ],
+    [
+     -76.08699,
+     40.60156
+    ]
+   ],
+   "checked": [
+    "usgs-auburn-1945-24k",
+    "esri-world-imagery"
+   ],
+   "note": "The Auburn sheet draws the track straight and unbroken between the two traced ends, so they are joined."
+  },
+  {
+   "line": "prr-schuylkill-branch-pottsville-port-clinton",
+   "end_at": [
+    -76.08608,
+    40.6008
+   ],
+   "joins": "prr-schuylkill-branch-pottsville-port-clinton",
+   "how": "traced-topo",
+   "points": [
+    [
+     -76.08608,
+     40.6008
+    ],
+    [
+     -76.08521,
+     40.59983
+    ]
+   ],
+   "checked": [
+    "usgs-auburn-1945-24k",
+    "esri-world-imagery"
+   ],
+   "note": "The Auburn sheet draws the track straight and unbroken between the two traced ends, so they are joined."
+  },
+  {
+   "line": "prr-schuylkill-branch-pottsville-port-clinton",
+   "end_at": [
+    -76.08476,
+    40.59911
+   ],
+   "joins": "prr-schuylkill-branch-pottsville-port-clinton",
+   "how": "traced-topo",
+   "points": [
+    [
+     -76.08476,
+     40.59911
+    ],
+    [
+     -76.08447,
+     40.59838
+    ]
+   ],
+   "checked": [
+    "usgs-auburn-1945-24k",
+    "esri-world-imagery"
+   ],
+   "note": "The Auburn sheet draws the track straight and unbroken between the two traced ends, so they are joined."
+  },
+  {
+   "line": "prr-schuylkill-branch-pottsville-port-clinton",
+   "end_at": [
+    -76.07639,
+    40.58884
+   ],
+   "joins": "prr-schuylkill-branch-pottsville-port-clinton",
+   "how": "traced-topo",
+   "points": [
+    [
+     -76.07639,
+     40.58884
+    ],
+    [
+     -76.0762,
+     40.58884
+    ]
+   ],
+   "checked": [
+    "usgs-auburn-1945-24k",
+    "esri-world-imagery"
+   ],
+   "note": "The Auburn sheet draws the track straight and unbroken between the two traced ends, so they are joined."
+  },
+  {
+   "line": "dlw-bloomsburg-kingston-shickshinny",
+   "end_at": [
+    -76.06585,
+    41.20555
+   ],
+   "joins": "dlw-bloomsburg-kingston-shickshinny",
+   "how": "traced-topo",
+   "points": [
+    [
+     -76.06585,
+     41.20555
+    ],
+    [
+     -76.06606,
+     41.20548
+    ]
+   ],
+   "checked": [
+    "usgs-nanticoke-1954-24k",
+    "esri-world-imagery"
+   ],
+   "note": "The Nanticoke sheet draws the track straight and unbroken between the two traced ends, so they are joined."
+  },
+  {
+   "line": "dlw-bloomsburg-kingston-shickshinny",
+   "end_at": [
+    -75.91335,
+    41.25276
+   ],
+   "joins": "dlw-bloomsburg-kingston-shickshinny",
+   "how": "traced-topo",
+   "points": [
+    [
+     -75.91335,
+     41.25276
+    ],
+    [
+     -75.91314,
+     41.25299
+    ]
+   ],
+   "checked": [
+    "usgs-kingston-1946-24k",
+    "esri-world-imagery"
+   ],
+   "note": "The Kingston sheet draws the track straight and unbroken between the two traced ends, so they are joined."
+  },
+  {
+   "line": "prr-schuylkill-branch-pottsville-port-clinton",
+   "end_at": [
+    -76.08442,
+    40.59823
+   ],
+   "joins": "prr-schuylkill-branch-pottsville-port-clinton",
+   "how": "traced-topo",
+   "points": [
+    [
+     -76.08442,
+     40.59823
+    ],
+    [
+     -76.084244,
+     40.597038
+    ],
+    [
+     -76.084076,
+     40.595209
+    ],
+    [
+     -76.083595,
+     40.593928
+    ],
+    [
+     -76.08258,
+     40.59251
+    ]
+   ],
+   "checked": [
+    "usgs-auburn-1945-24k",
+    "esri-world-imagery"
+   ],
+   "note": "Traced from the 1945 Auburn sheet, which draws the track curving south along the river between the two pieces."
+  },
+  {
+   "line": "spur-locust-spring-colliery",
+   "end_at": [
+    -76.43653,
+    40.76912
+   ],
+   "joins": "reading-ashland-gordon-locust-gap",
+   "how": "traced-topo",
+   "points": [
+    [
+     -76.43653,
+     40.76912
+    ],
+    [
+     -76.435179,
+     40.769415
+    ],
+    [
+     -76.433975,
+     40.769525
+    ],
+    [
+     -76.432772,
+     40.769653
+    ],
+    [
+     -76.431569,
+     40.769781
+    ],
+    [
+     -76.430846,
+     40.769854
+    ]
+   ],
+   "checked": [
+    "usgs-mount-carmel-1947-24k"
+   ],
+   "note": "The 1947 sheet draws the colliery track continuing east along the south side of the creek below Locust Gap and merging into the Reading line; traced from that sheet."
+  },
+  {
+   "line": "spur-locust-summit-central-breaker",
+   "end_at": [
+    -76.41839,
+    40.77239
+   ],
+   "joins": "reading-ashland-gordon-locust-gap",
+   "how": "traced-topo",
+   "points": [
+    [
+     -76.41839,
+     40.77239
+    ],
+    [
+     -76.419534,
+     40.771847
+    ],
+    [
+     -76.420256,
+     40.771481
+    ],
+    [
+     -76.420858,
+     40.771225
+    ]
+   ],
+   "checked": [
+    "usgs-mount-carmel-1947-24k"
+   ],
+   "note": "The 1947 sheet draws the breaker yard at Locust Summit narrowing west into the Reading main line; the north edge track of the yard is traced from that sheet to the throat."
+  },
+  {
+   "line": "spur-girard-mammoth-colliery",
+   "end_at": [
+    -76.26504,
+    40.81417
+   ],
+   "joins": "lv-delano-shenandoah-raven-run",
+   "how": "traced-topo",
+   "points": [
+    [
+     -76.26504,
+     40.81417
+    ],
+    [
+     -76.264991,
+     40.814729
+    ],
+    [
+     -76.264629,
+     40.815461
+    ],
+    [
+     -76.264147,
+     40.816193
+    ],
+    [
+     -76.263544,
+     40.816778
+    ]
+   ],
+   "checked": [
+    "usgs-ashland-1947-24k"
+   ],
+   "note": "The 1947 sheet draws this track running north from the colliery and joining the Lehigh Valley line; traced from that sheet."
+  },
+  {
+   "line": "spur-st-nicholas-breaker",
+   "end_at": [
+    -76.17727,
+    40.80425
+   ],
+   "joins": "reading-east-mahanoy-jct-st-nicholas",
+   "how": "osm",
+   "osm": [
+    488727350
+   ],
+   "points": [
+    [
+     -76.17727,
+     40.80425
+    ],
+    [
+     -76.1772184,
+     40.8041853
+    ],
+    [
+     -76.1773123,
+     40.8039884
+    ],
+    [
+     -76.1774303,
+     40.8038056
+    ],
+    [
+     -76.1776556,
+     40.8035864
+    ],
+    [
+     -76.1779023,
+     40.8034118
+    ]
+   ],
+   "checked": [
+    "usgs-shenandoah-1950-24k"
+   ],
+   "note": "OpenStreetMap track carries the breaker siding south into the Reading yard at St. Nicholas; the 1950 sheet draws the track continuous here."
+  },
+  {
+   "line": "spur-sterling-colliery",
+   "end_at": [
+    -76.56713,
+    40.77813
+   ],
+   "joins": "branch-shamokin-burnside",
+   "how": "traced-topo",
+   "points": [
+    [
+     -76.56713,
+     40.77813
+    ],
+    [
+     -76.568019,
+     40.778034
+    ],
+    [
+     -76.568458,
+     40.778225
+    ],
+    [
+     -76.56817,
+     40.77836
+    ]
+   ],
+   "checked": [
+    "usgs-shamokin-1943-62k"
+   ],
+   "note": "The 1943 sheet draws the track up the run curving north into the end of the track from Shamokin here; traced from that sheet."
+  },
+  {
+   "line": "spur-burnside-colliery",
+   "end_at": [
+    -76.56895,
+    40.77771
+   ],
+   "joins": "branch-shamokin-burnside",
+   "how": "traced-topo",
+   "points": [
+    [
+     -76.56895,
+     40.77771
+    ],
+    [
+     -76.56896,
+     40.778034
+    ],
+    [
+     -76.56817,
+     40.77836
+    ]
+   ],
+   "checked": [
+    "usgs-shamokin-1943-62k"
+   ],
+   "note": "The 1943 sheet draws the track toward Burnside meeting the end of the track from Shamokin here; traced from that sheet."
+  }
+ ]
+}

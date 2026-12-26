@@ -1,0 +1,1079 @@
+{
+ "type": "FeatureCollection",
+ "about": "Points: stations, yards, tunnels, bridges, coal pockets, coaling towers, roundhouses, junctions and wrecks. Format: see DATA-FORMAT.md.",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mahanoy-tunnel",
+    "name": "Mahanoy Tunnel",
+    "kind": "tunnel",
+    "field": "Western Middle",
+    "towns": [
+     "Mahanoy City"
+    ],
+    "owners": [
+     {
+      "railroad": "reading",
+      "from": 1863,
+      "to": 1976,
+      "note": "Built by the East Mahanoy Railroad (incorporated 1854), leased to the Little Schuylkill company in 1860. The Philadelphia & Reading ran trains over it from June 22, 1863 and leased it for 999 years from Dec. 1, 1896."
+     },
+     {
+      "railroad": "conrail",
+      "from": 1976,
+      "to": 1990
+     },
+     {
+      "railroad": "rbmn",
+      "from": 1990,
+      "to": null,
+      "note": "Reading Blue Mountain & Northern (operator from PennDOT; 1990 is its purchase of Conrail's \"Reading Cluster\" as given by Wikipedia)."
+     }
+    ],
+    "opened": 1863,
+    "abandoned": null,
+    "status": "active",
+    "collieries": [],
+    "history": "About 4,000 feet long, carrying the Reading under Broad Mountain and the divide between the Delaware and Susquehanna watersheds into the Mahanoy Valley. The 1949 sheet draws it under Vulcan Hill, ending at Mahanoy Tunnel station. Its opening let coal trains avoid the Mahanoy Plane. Still in use. About 1050 m of it is mapped in OpenStreetMap; the point marks its middle.",
+    "sources": [
+     {
+      "title": "OpenStreetMap railway stations, tunnels and yards (© OpenStreetMap contributors, ODbL), downloaded 2026-12-20",
+      "url": "https://www.openstreetmap.org/copyright"
+     },
+     {
+      "title": "Wikipedia, \"List of tunnels in Pennsylvania\" (name, place, railroad and length; not yet checked against a primary source)",
+      "url": "https://en.wikipedia.org/wiki/List_of_tunnels_in_Pennsylvania"
+     },
+     {
+      "title": "Wikipedia, \"Mahanoy Plane\" (used for the tunnel replacing the plane; not yet checked against a primary source)",
+      "url": "https://en.wikipedia.org/wiki/Mahanoy_Plane"
+     },
+     {
+      "title": "USGS Delano, PA quadrangle 1:24,000, 1949",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Delano_170473_1949_24000_geo.tif",
+      "sheet": "usgs-delano-1949-24k"
+     },
+     {
+      "title": "USGS Mahanoy, PA quadrangle 1:62,500, 1893",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Mahanoy_170176_1893_62500_geo.tif",
+      "sheet": "usgs-mahanoy-1893-62k"
+     }
+    ],
+    "on_line": "reading-east-mahanoy-jct-st-nicholas",
+    "located": {
+     "method": "osm",
+     "osm": [
+      "way/96191902"
+     ],
+     "checked": [
+      "usgs-delano-1949-24k",
+      "usgs-mahanoy-1893-62k"
+     ],
+     "accuracy_m": 25,
+     "note": "OpenStreetMap position; drawn over the sheets listed, where it falls on the track they draw."
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.09491,
+     40.81732
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "lofty-tunnel",
+    "name": "Lofty Tunnel",
+    "kind": "tunnel",
+    "field": "Outlet",
+    "towns": [
+     "Lofty"
+    ],
+    "owners": [
+     {
+      "railroad": "shortline",
+      "from": 1854,
+      "to": 1872,
+      "note": "Catawissa, Williamsport & Erie Railroad (the old Little Schuylkill & Susquehanna, renamed March 20, 1849); reorganized as the Catawissa Railroad on March 21, 1860."
+     },
+     {
+      "railroad": "reading",
+      "from": 1872,
+      "to": null,
+      "note": "Leased to the Philadelphia & Reading on November 1, 1872. When this stretch was given up has not been found yet."
+     }
+    ],
+    "opened": 1854,
+    "abandoned": null,
+    "status": "abandoned",
+    "collieries": [],
+    "history": "About 1,100 feet long, carrying the Catawissa line under Broad Mountain and the Delaware-Susquehanna divide at Lofty. Abandoned with the line. About 270 m of it is mapped in OpenStreetMap; the point marks its middle.",
+    "sources": [
+     {
+      "title": "OpenStreetMap railway stations, tunnels and yards (© OpenStreetMap contributors, ODbL), downloaded 2026-12-20",
+      "url": "https://www.openstreetmap.org/copyright"
+     },
+     {
+      "title": "Wikipedia, \"List of tunnels in Pennsylvania\" (name, place, railroad and length; not yet checked against a primary source)",
+      "url": "https://en.wikipedia.org/wiki/List_of_tunnels_in_Pennsylvania"
+     },
+     {
+      "title": "USGS Delano, PA quadrangle 1:24,000, 1949",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Delano_170473_1949_24000_geo.tif",
+      "sheet": "usgs-delano-1949-24k"
+     },
+     {
+      "title": "USGS Mahanoy, PA quadrangle 1:62,500, 1893",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Mahanoy_170176_1893_62500_geo.tif",
+      "sheet": "usgs-mahanoy-1893-62k"
+     }
+    ],
+    "on_line": "reading-catawissa-tamanend-west",
+    "located": {
+     "method": "osm",
+     "osm": [
+      "way/96325706"
+     ],
+     "checked": [
+      "usgs-delano-1949-24k",
+      "usgs-mahanoy-1893-62k"
+     ],
+     "accuracy_m": 25,
+     "note": "OpenStreetMap position; drawn over the sheets listed, where it falls on the track they draw."
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.03276,
+     40.87053
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "hauto-tunnel",
+    "name": "Hauto Tunnel",
+    "kind": "tunnel",
+    "field": "Southern",
+    "towns": [
+     "Lansford",
+     "Hauto",
+     "Nesquehoning"
+    ],
+    "owners": [
+     {
+      "railroad": "unknown",
+      "from": 1872,
+      "to": null,
+      "note": "Builder not yet checked."
+     },
+     {
+      "railroad": "lne",
+      "from": null,
+      "to": null,
+      "note": "Named as a Lehigh & New England tunnel in the list of Pennsylvania tunnels."
+     }
+    ],
+    "opened": 1872,
+    "abandoned": null,
+    "status": "abandoned",
+    "collieries": [],
+    "history": "A single-track tunnel about 1.1 miles long, dug in 1871-72 under Nesquehoning Mountain between Lansford in the Panther Creek valley and the line near the Hauto dam. It cut about 15 miles off the haul from the Panther Creek mines toward the Lehigh Canal. The 1893 sheet labels it \"Tunnel\". Later used by the Lehigh & New England; abandoned. About 1180 m of it is mapped in OpenStreetMap; the point marks its middle.",
+    "sources": [
+     {
+      "title": "OpenStreetMap railway stations, tunnels and yards (© OpenStreetMap contributors, ODbL), downloaded 2026-12-20",
+      "url": "https://www.openstreetmap.org/copyright"
+     },
+     {
+      "title": "Wikipedia, \"Hauto Tunnel\" (used for the 1871-72 construction, length and purpose; not yet checked against a primary source)",
+      "url": "https://en.wikipedia.org/wiki/Hauto_Tunnel"
+     },
+     {
+      "title": "Wikipedia, \"List of tunnels in Pennsylvania\" (name, place, railroad and length; not yet checked against a primary source)",
+      "url": "https://en.wikipedia.org/wiki/List_of_tunnels_in_Pennsylvania"
+     },
+     {
+      "title": "USGS Hazleton, PA quadrangle (surveyed 1889) 1:62,500, 1893",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Hazleton_167855_1893_62500_geo.tif",
+      "sheet": "usgs-hazleton-1893-62k"
+     },
+     {
+      "title": "USGS Nesquehoning, PA quadrangle 1:24,000, 1948",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Nesquehoning_171720_1948_24000_geo.tif",
+      "sheet": "usgs-nesquehoning-1948-24k"
+     }
+    ],
+    "located": {
+     "method": "osm",
+     "osm": [
+      "way/96910848"
+     ],
+     "checked": [
+      "usgs-hazleton-1893-62k",
+      "usgs-nesquehoning-1948-24k"
+     ],
+     "accuracy_m": 60,
+     "note": "OpenStreetMap position; drawn over the sheets listed, where it falls on the track they draw."
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.88984,
+     40.83924
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "rockport-tunnel",
+    "name": "Rockport Tunnel",
+    "kind": "tunnel",
+    "field": "Outlet",
+    "towns": [
+     "Rockport"
+    ],
+    "owners": [
+     {
+      "railroad": "lv",
+      "from": null,
+      "to": 1976
+     },
+     {
+      "railroad": "conrail",
+      "from": 1976,
+      "to": null
+     },
+     {
+      "railroad": "rbmn",
+      "from": null,
+      "to": null
+     }
+    ],
+    "opened": null,
+    "abandoned": null,
+    "status": "active",
+    "collieries": [],
+    "history": "Carries the Lehigh Valley main line through a bend of the Lehigh Gorge at Rockport. The 1922 sheet labels it \"Rockport Tunnel\". Its south portal can be seen from the towpath across the river. Still in use. About 380 m of it is mapped in OpenStreetMap; the point marks its middle.",
+    "sources": [
+     {
+      "title": "OpenStreetMap railway stations, tunnels and yards (© OpenStreetMap contributors, ODbL), downloaded 2026-12-20",
+      "url": "https://www.openstreetmap.org/copyright"
+     },
+     {
+      "title": "Wikipedia, \"List of tunnels in Pennsylvania\" (name, place, railroad and length; not yet checked against a primary source)",
+      "url": "https://en.wikipedia.org/wiki/List_of_tunnels_in_Pennsylvania"
+     },
+     {
+      "title": "USGS Mauch Chunk, PA quadrangle 1:62,500, 1922",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Mauch%20Chunk_171125_1922_62500_geo.tif",
+      "sheet": "usgs-mauch-chunk-1922-62k"
+     },
+     {
+      "title": "USGS Hazleton, PA quadrangle (surveyed 1889) 1:62,500, 1893",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Hazleton_167855_1893_62500_geo.tif",
+      "sheet": "usgs-hazleton-1893-62k"
+     }
+    ],
+    "located": {
+     "method": "osm",
+     "osm": [
+      "way/164473300"
+     ],
+     "checked": [
+      "usgs-mauch-chunk-1922-62k",
+      "usgs-hazleton-1893-62k"
+     ],
+     "accuracy_m": 60,
+     "note": "OpenStreetMap position; drawn over the sheets listed, where it falls on the track they draw."
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.74381,
+     40.97261
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nay-aug-tunnel",
+    "name": "Nay Aug Tunnel",
+    "kind": "tunnel",
+    "field": "Outlet",
+    "towns": [
+     "Scranton",
+     "Dunmore"
+    ],
+    "owners": [
+     {
+      "railroad": "dlw",
+      "from": 1856,
+      "to": 1960,
+      "note": "Built by the DL&W as the Delaware & Cobb's Gap line, its Southern Division."
+     },
+     {
+      "railroad": "el",
+      "from": 1960,
+      "to": 1976,
+      "note": "The DL&W merged with the Erie on October 17, 1960."
+     },
+     {
+      "railroad": "conrail",
+      "from": 1976,
+      "to": 1999
+     },
+     {
+      "railroad": "shortline",
+      "from": 1999,
+      "to": null,
+      "note": "Owned by the Pennsylvania Northeast Regional Railroad Authority and run by the Delaware-Lackawanna Railroad and Steamtown National Historic Site (Wikipedia; operator also from PennDOT)."
+     }
+    ],
+    "opened": 1856,
+    "abandoned": null,
+    "status": "active",
+    "collieries": [],
+    "history": "Carries the Lackawanna main line east out of Scranton through the Roaring Brook gorge at Nay Aug Park. OpenStreetMap has a second, parallel bore beside it. Still in use. About 230 m of it is mapped in OpenStreetMap; the point marks its middle.",
+    "sources": [
+     {
+      "title": "OpenStreetMap railway stations, tunnels and yards (© OpenStreetMap contributors, ODbL), downloaded 2026-12-20",
+      "url": "https://www.openstreetmap.org/copyright"
+     },
+     {
+      "title": "Wikipedia, \"List of tunnels in Pennsylvania\" (name, place, railroad and length; not yet checked against a primary source)",
+      "url": "https://en.wikipedia.org/wiki/List_of_tunnels_in_Pennsylvania"
+     },
+     {
+      "title": "USGS Scranton, PA quadrangle 1:62,500, 1893",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Scranton_462065_1893_62500_geo.tif",
+      "sheet": "usgs-scranton-1893-62k"
+     }
+    ],
+    "on_line": "dlw-scranton-moscow-pocono",
+    "located": {
+     "method": "osm",
+     "osm": [
+      "way/173223352"
+     ],
+     "checked": [
+      "usgs-scranton-1893-62k"
+     ],
+     "accuracy_m": 60,
+     "note": "OpenStreetMap position; drawn over the sheets listed, where it falls on the track they draw."
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.6383,
+     41.40054
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "shuman-tunnel",
+    "name": "Shuman Tunnel",
+    "kind": "tunnel",
+    "field": "Outlet",
+    "towns": [
+     "Mainville",
+     "Shuman"
+    ],
+    "owners": [
+     {
+      "railroad": "shortline",
+      "from": 1854,
+      "to": 1872,
+      "note": "Catawissa, Williamsport & Erie Railroad (the old Little Schuylkill & Susquehanna, renamed March 20, 1849); reorganized as the Catawissa Railroad on March 21, 1860."
+     },
+     {
+      "railroad": "reading",
+      "from": 1872,
+      "to": null,
+      "note": "Leased to the Philadelphia & Reading on November 1, 1872. When this stretch was given up has not been found yet."
+     }
+    ],
+    "opened": 1854,
+    "abandoned": null,
+    "status": "abandoned",
+    "collieries": [],
+    "history": "A short tunnel on the Catawissa line at Shuman, near Mainville; the 1894 sheet draws the line through this point. Abandoned with the line. About 140 m of it is mapped in OpenStreetMap; the point marks its middle.",
+    "sources": [
+     {
+      "title": "OpenStreetMap railway stations, tunnels and yards (© OpenStreetMap contributors, ODbL), downloaded 2026-12-20",
+      "url": "https://www.openstreetmap.org/copyright"
+     },
+     {
+      "title": "Wikipedia, \"List of tunnels in Pennsylvania\" (name, place, railroad and length; not yet checked against a primary source)",
+      "url": "https://en.wikipedia.org/wiki/List_of_tunnels_in_Pennsylvania"
+     },
+     {
+      "title": "USGS Catawissa, PA quadrangle (surveyed 1889) 1:62,500, 1894",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Catawissa_169862_1894_62500_geo.tif",
+      "sheet": "usgs-catawissa-1894-62k"
+     }
+    ],
+    "on_line": "reading-catawissa-tamanend-west",
+    "located": {
+     "method": "osm",
+     "osm": [
+      "way/919370915"
+     ],
+     "checked": [
+      "usgs-catawissa-1894-62k"
+     ],
+     "accuracy_m": 60,
+     "note": "OpenStreetMap position; drawn over the sheets listed, where it falls on the track they draw."
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.31254,
+     40.9492
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "jeddo-railroad-tunnel",
+    "name": "Jeddo railroad tunnel",
+    "kind": "tunnel",
+    "field": "Eastern Middle",
+    "towns": [
+     "Hazle Brook",
+     "Jeddo"
+    ],
+    "owners": [
+     {
+      "railroad": "lv",
+      "from": null,
+      "to": 1976
+     },
+     {
+      "railroad": "conrail",
+      "from": 1976,
+      "to": null
+     },
+     {
+      "railroad": "rbmn",
+      "from": null,
+      "to": null
+     }
+    ],
+    "opened": null,
+    "abandoned": null,
+    "status": "active",
+    "collieries": [],
+    "history": "A Lehigh Valley tunnel at Hazle Brook, still used by the Reading & Northern. Not to be confused with the Jeddo mine drainage tunnel. The 1947 sheet draws the track through this point. About 260 m of it is mapped in OpenStreetMap; the point marks its middle.",
+    "sources": [
+     {
+      "title": "OpenStreetMap railway stations, tunnels and yards (© OpenStreetMap contributors, ODbL), downloaded 2026-12-20",
+      "url": "https://www.openstreetmap.org/copyright"
+     },
+     {
+      "title": "Wikipedia, \"List of tunnels in Pennsylvania\" (name, place, railroad and length; not yet checked against a primary source)",
+      "url": "https://en.wikipedia.org/wiki/List_of_tunnels_in_Pennsylvania"
+     },
+     {
+      "title": "USGS Hazleton, PA quadrangle 1:24,000, 1947",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Hazleton_171944_1947_24000_geo.tif",
+      "sheet": "usgs-hazleton-1947-24k"
+     }
+    ],
+    "located": {
+     "method": "osm",
+     "osm": [
+      "way/96779138"
+     ],
+     "checked": [
+      "usgs-hazleton-1947-24k"
+     ],
+     "accuracy_m": 25,
+     "note": "OpenStreetMap position; drawn over the sheets listed, where it falls on the track they draw."
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.88753,
+     40.98292
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "glenburn-station",
+    "name": "Glenburn station",
+    "kind": "station",
+    "field": "Northern",
+    "towns": [
+     "Glenburn"
+    ],
+    "owners": [
+     {
+      "railroad": "shortline",
+      "from": 1851,
+      "to": 1853,
+      "note": "Liggett's Gap Railroad (chartered 1849), renamed Lackawanna & Western on April 14, 1851."
+     },
+     {
+      "railroad": "dlw",
+      "from": 1853,
+      "to": 1960,
+      "note": "Consolidated into the Delaware, Lackawanna & Western on March 11, 1853."
+     },
+     {
+      "railroad": "el",
+      "from": 1960,
+      "to": 1976,
+      "note": "The DL&W merged with the Erie on October 17, 1960."
+     },
+     {
+      "railroad": "conrail",
+      "from": 1976,
+      "to": 1980
+     },
+     {
+      "railroad": "dh",
+      "from": 1980,
+      "to": 2014,
+      "note": "Sold by Conrail to the Delaware & Hudson (Wikipedia gives both 1979 and 1980); the D&H was owned by Canadian Pacific from 1991."
+     },
+     {
+      "railroad": "ns",
+      "from": 2014,
+      "to": null,
+      "note": "Bought by Norfolk Southern from Canadian Pacific in 2014."
+     }
+    ],
+    "opened": null,
+    "abandoned": null,
+    "status": "active",
+    "collieries": [],
+    "history": "A Lackawanna station north of Clarks Summit. OpenStreetMap marks it as a former station.",
+    "sources": [
+     {
+      "title": "OpenStreetMap railway stations, tunnels and yards (© OpenStreetMap contributors, ODbL), downloaded 2026-12-20",
+      "url": "https://www.openstreetmap.org/copyright"
+     },
+     {
+      "title": "USGS Dundaff, PA quadrangle 1:62,500, 1892",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Dundaff_167741_1892_62500_geo.tif",
+      "sheet": "usgs-dundaff-1892-62k"
+     }
+    ],
+    "on_line": "dlw-scranton-clarks-summit-dalton",
+    "located": {
+     "method": "osm",
+     "osm": [
+      "node/1338951542"
+     ],
+     "checked": [
+      "usgs-dundaff-1892-62k"
+     ],
+     "accuracy_m": 60,
+     "note": "OpenStreetMap position; drawn over the sheets listed, where it falls on the track they draw."
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.72389,
+     41.52375
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "peckville-station",
+    "name": "Peckville station",
+    "kind": "station",
+    "field": "Northern",
+    "towns": [
+     "Peckville"
+    ],
+    "owners": [
+     {
+      "railroad": "dh",
+      "from": 1871,
+      "to": null,
+      "note": "Built by the Delaware & Hudson Canal Company in 1871 to carry its steam line north from Valley Junction to Carbondale, parallel to its gravity railroad. The Delaware & Hudson Canal Company became the Delaware & Hudson Company, owned by Canadian Pacific from 1991."
+     },
+     {
+      "railroad": "shortline",
+      "from": null,
+      "to": null,
+      "note": "Run today as the Carbondale Line by the Delaware-Lackawanna Railroad (operator from PennDOT and OpenStreetMap). When it changed hands has not been found yet."
+     }
+    ],
+    "opened": null,
+    "abandoned": null,
+    "status": "active",
+    "collieries": [],
+    "history": "A Delaware & Hudson station in Peckville. OpenStreetMap marks it as a former station.",
+    "sources": [
+     {
+      "title": "OpenStreetMap railway stations, tunnels and yards (© OpenStreetMap contributors, ODbL), downloaded 2026-12-20",
+      "url": "https://www.openstreetmap.org/copyright"
+     },
+     {
+      "title": "USGS Scranton, PA quadrangle 1:62,500, 1893",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Scranton_462065_1893_62500_geo.tif",
+      "sheet": "usgs-scranton-1893-62k"
+     }
+    ],
+    "on_line": "dh-olyphant-carbondale",
+    "located": {
+     "method": "osm",
+     "osm": [
+      "node/367958566"
+     ],
+     "checked": [
+      "usgs-scranton-1893-62k"
+     ],
+     "accuracy_m": 60,
+     "note": "OpenStreetMap position; drawn over the sheets listed, where it falls on the track they draw."
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.5713,
+     41.47647
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "winton-station",
+    "name": "Winton station",
+    "kind": "station",
+    "field": "Northern",
+    "towns": [
+     "Winton"
+    ],
+    "owners": [
+     {
+      "railroad": "dh",
+      "from": 1871,
+      "to": null,
+      "note": "Built by the Delaware & Hudson Canal Company in 1871 to carry its steam line north from Valley Junction to Carbondale, parallel to its gravity railroad. The Delaware & Hudson Canal Company became the Delaware & Hudson Company, owned by Canadian Pacific from 1991."
+     },
+     {
+      "railroad": "shortline",
+      "from": null,
+      "to": null,
+      "note": "Run today as the Carbondale Line by the Delaware-Lackawanna Railroad (operator from PennDOT and OpenStreetMap). When it changed hands has not been found yet."
+     }
+    ],
+    "opened": null,
+    "abandoned": null,
+    "status": "active",
+    "collieries": [],
+    "history": "A Delaware & Hudson station at Winton. OpenStreetMap marks it as a former station.",
+    "sources": [
+     {
+      "title": "OpenStreetMap railway stations, tunnels and yards (© OpenStreetMap contributors, ODbL), downloaded 2026-12-20",
+      "url": "https://www.openstreetmap.org/copyright"
+     },
+     {
+      "title": "USGS Scranton, PA quadrangle 1:62,500, 1893",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Scranton_462065_1893_62500_geo.tif",
+      "sheet": "usgs-scranton-1893-62k"
+     }
+    ],
+    "on_line": "dh-olyphant-carbondale",
+    "located": {
+     "method": "osm",
+     "osm": [
+      "node/367958637"
+     ],
+     "checked": [
+      "usgs-scranton-1893-62k"
+     ],
+     "accuracy_m": 60,
+     "note": "OpenStreetMap position; drawn over the sheets listed, where it falls on the track they draw."
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.5488,
+     41.48147
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "green-ridge-station",
+    "name": "Green Ridge station",
+    "kind": "station",
+    "field": "Northern",
+    "towns": [
+     "Scranton",
+     "Green Ridge"
+    ],
+    "owners": [
+     {
+      "railroad": "dh",
+      "from": 1863,
+      "to": null,
+      "note": "Steam line built by the Delaware & Hudson Canal Company from its gravity railroad at Olyphant to new mines at Providence in 1860 and on to Scranton in 1863. The Delaware & Hudson Canal Company became the Delaware & Hudson Company, owned by Canadian Pacific from 1991."
+     },
+     {
+      "railroad": "shortline",
+      "from": null,
+      "to": null,
+      "note": "Run today as the Carbondale Line by the Delaware-Lackawanna Railroad (operator from PennDOT and OpenStreetMap). When it changed hands has not been found yet."
+     }
+    ],
+    "opened": null,
+    "abandoned": null,
+    "status": "active",
+    "collieries": [],
+    "history": "A Delaware & Hudson station in the Green Ridge section of Scranton. OpenStreetMap marks it as a former station.",
+    "sources": [
+     {
+      "title": "OpenStreetMap railway stations, tunnels and yards (© OpenStreetMap contributors, ODbL), downloaded 2026-12-20",
+      "url": "https://www.openstreetmap.org/copyright"
+     },
+     {
+      "title": "USGS Scranton, PA quadrangle 1:62,500, 1893",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Scranton_462065_1893_62500_geo.tif",
+      "sheet": "usgs-scranton-1893-62k"
+     }
+    ],
+    "on_line": "dh-scranton-olyphant",
+    "located": {
+     "method": "osm",
+     "osm": [
+      "node/367958666"
+     ],
+     "checked": [
+      "usgs-scranton-1893-62k"
+     ],
+     "accuracy_m": 60,
+     "note": "OpenStreetMap position; drawn over the sheets listed, where it falls on the track they draw."
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.6538,
+     41.42841
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "tamaqua-station",
+    "name": "Tamaqua station",
+    "kind": "station",
+    "field": "Southern",
+    "towns": [
+     "Tamaqua"
+    ],
+    "owners": [
+     {
+      "railroad": "shortline",
+      "from": 1854,
+      "to": 1863,
+      "note": "Little Schuylkill Navigation, Railroad & Coal Company (chartered 1826 as the Schuylkill East Branch Navigation; allowed to build a railroad instead of a canal in 1828)."
+     },
+     {
+      "railroad": "reading",
+      "from": 1863,
+      "to": 1976,
+      "note": "The Philadelphia & Reading operated the Little Schuylkill from April 1, 1863 and took a 93-year lease on July 7, 1868; the ICC valuation lists a 999-year lease from Dec. 1, 1896."
+     },
+     {
+      "railroad": "conrail",
+      "from": 1976,
+      "to": 1990
+     },
+     {
+      "railroad": "rbmn",
+      "from": 1990,
+      "to": null,
+      "note": "Reading Blue Mountain & Northern (operator from PennDOT; 1990 is its purchase of Conrail's \"Reading Cluster\" as given by Wikipedia)."
+     }
+    ],
+    "opened": 1874,
+    "abandoned": null,
+    "status": "active",
+    "collieries": [],
+    "history": "The Reading station at Tamaqua, built in 1874 and closed to regular passengers in 1961. Restored, it is now a visitor center and the boarding place for Reading & Northern excursion trains.",
+    "sources": [
+     {
+      "title": "OpenStreetMap railway stations, tunnels and yards (© OpenStreetMap contributors, ODbL), downloaded 2026-12-20",
+      "url": "https://www.openstreetmap.org/copyright"
+     },
+     {
+      "title": "Wikipedia, \"Tamaqua station\" (used for its present use; not yet checked against a primary source)",
+      "url": "https://en.wikipedia.org/wiki/Tamaqua_station"
+     },
+     {
+      "title": "Wikidata Q7680717, \"Tamaqua Railroad Station\" (1874 opening, 1961 closing)",
+      "url": "https://www.wikidata.org/wiki/Q7680717"
+     },
+     {
+      "title": "USGS Hazleton, PA quadrangle (surveyed 1889) 1:62,500, 1893",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Hazleton_167855_1893_62500_geo.tif",
+      "sheet": "usgs-hazleton-1893-62k"
+     }
+    ],
+    "on_line": "little-schuylkill-tamaqua-east-mahanoy-jct",
+    "located": {
+     "method": "osm",
+     "osm": [
+      "node/3443516995"
+     ],
+     "checked": [
+      "usgs-hazleton-1893-62k"
+     ],
+     "accuracy_m": 60,
+     "note": "OpenStreetMap position; drawn over the sheets listed, where it falls on the track they draw."
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.96993,
+     40.79804
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "schuylkill-haven-station",
+    "name": "Schuylkill Haven station",
+    "kind": "station",
+    "field": "Southern",
+    "towns": [
+     "Schuylkill Haven"
+    ],
+    "owners": [
+     {
+      "railroad": "reading",
+      "from": 1842,
+      "to": 1976,
+      "note": "Philadelphia & Reading Railroad; Reading Company from 1924."
+     },
+     {
+      "railroad": "conrail",
+      "from": 1976,
+      "to": 1990
+     },
+     {
+      "railroad": "rbmn",
+      "from": 1990,
+      "to": null,
+      "note": "Reading Blue Mountain & Northern (operator from PennDOT; 1990 is its purchase of Conrail's \"Reading Cluster\" as given by Wikipedia)."
+     }
+    ],
+    "opened": null,
+    "abandoned": null,
+    "status": "active",
+    "collieries": [],
+    "history": "The Reading station at 12 West Main Street, Schuylkill Haven. Passenger service ended in 1981; the site is now the Reading & Northern office building.",
+    "sources": [
+     {
+      "title": "OpenStreetMap railway stations, tunnels and yards (© OpenStreetMap contributors, ODbL), downloaded 2026-12-20",
+      "url": "https://www.openstreetmap.org/copyright"
+     },
+     {
+      "title": "Wikipedia, \"Schuylkill Haven station\" (used for its address, closing and present use; not yet checked against a primary source)",
+      "url": "https://en.wikipedia.org/wiki/Schuylkill_Haven_station"
+     },
+     {
+      "title": "USGS Pottsville, PA quadrangle 1:24,000, 1944",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Pottsville_221502_1944_24000_geo.tif",
+      "sheet": "usgs-pottsville-1944-24k"
+     },
+     {
+      "title": "USGS Pottsville, PA quadrangle (surveyed 1889) 1:62,500, 1891",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Pottsville_169963_1891_62500_geo.tif",
+      "sheet": "usgs-pottsville-1891-62k"
+     }
+    ],
+    "on_line": "reading-port-clinton-schuylkill-haven",
+    "located": {
+     "method": "osm",
+     "osm": [
+      "node/13695469710"
+     ],
+     "checked": [
+      "usgs-pottsville-1944-24k",
+      "usgs-pottsville-1891-62k"
+     ],
+     "accuracy_m": 25,
+     "note": "OpenStreetMap position; drawn over the sheets listed, where it falls on the track they draw."
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.17278,
+     40.62856
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "port-clinton-station",
+    "name": "Port Clinton station",
+    "kind": "station",
+    "field": "Southern",
+    "towns": [
+     "Port Clinton"
+    ],
+    "owners": [
+     {
+      "railroad": "reading",
+      "from": 1842,
+      "to": 1976,
+      "note": "Philadelphia & Reading Railroad; Reading Company from 1924."
+     },
+     {
+      "railroad": "conrail",
+      "from": 1976,
+      "to": 1990
+     },
+     {
+      "railroad": "rbmn",
+      "from": 1990,
+      "to": null,
+      "note": "Reading Blue Mountain & Northern (operator from PennDOT; 1990 is its purchase of Conrail's \"Reading Cluster\" as given by Wikipedia)."
+     }
+    ],
+    "opened": null,
+    "abandoned": null,
+    "status": "active",
+    "collieries": [],
+    "history": "At Port Clinton, where the Little Schuylkill line meets the Schuylkill line. Now a Reading & Northern stop.",
+    "sources": [
+     {
+      "title": "OpenStreetMap railway stations, tunnels and yards (© OpenStreetMap contributors, ODbL), downloaded 2026-12-20",
+      "url": "https://www.openstreetmap.org/copyright"
+     },
+     {
+      "title": "USGS Auburn, PA quadrangle 1:24,000, 1945",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Auburn_168035_1945_24000_geo.tif",
+      "sheet": "usgs-auburn-1945-24k"
+     },
+     {
+      "title": "USGS Pottsville, PA quadrangle (surveyed 1889) 1:62,500, 1891",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Pottsville_169963_1891_62500_geo.tif",
+      "sheet": "usgs-pottsville-1891-62k"
+     }
+    ],
+    "on_line": "reading-port-clinton-schuylkill-haven",
+    "located": {
+     "method": "osm",
+     "osm": [
+      "node/3456663303"
+     ],
+     "checked": [
+      "usgs-auburn-1945-24k",
+      "usgs-pottsville-1891-62k"
+     ],
+     "accuracy_m": 25,
+     "note": "OpenStreetMap position; drawn over the sheets listed, where it falls on the track they draw."
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.0247,
+     40.57617
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "port-clinton-yard",
+    "name": "Port Clinton Yard",
+    "kind": "yard",
+    "field": "Southern",
+    "towns": [
+     "Port Clinton"
+    ],
+    "owners": [
+     {
+      "railroad": "reading",
+      "from": 1842,
+      "to": 1976,
+      "note": "Philadelphia & Reading Railroad; Reading Company from 1924."
+     },
+     {
+      "railroad": "conrail",
+      "from": 1976,
+      "to": 1990
+     },
+     {
+      "railroad": "rbmn",
+      "from": 1990,
+      "to": null,
+      "note": "Reading Blue Mountain & Northern (operator from PennDOT; 1990 is its purchase of Conrail's \"Reading Cluster\" as given by Wikipedia)."
+     }
+    ],
+    "opened": null,
+    "abandoned": null,
+    "status": "active",
+    "collieries": [],
+    "history": "Reading & Northern yard at Port Clinton. The 1945 sheet draws several tracks side by side here.",
+    "sources": [
+     {
+      "title": "OpenStreetMap railway stations, tunnels and yards (© OpenStreetMap contributors, ODbL), downloaded 2026-12-20",
+      "url": "https://www.openstreetmap.org/copyright"
+     },
+     {
+      "title": "USGS Auburn, PA quadrangle 1:24,000, 1945",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Auburn_168035_1945_24000_geo.tif",
+      "sheet": "usgs-auburn-1945-24k"
+     }
+    ],
+    "on_line": "reading-port-clinton-schuylkill-haven",
+    "located": {
+     "method": "osm",
+     "osm": [
+      "node/12818427416"
+     ],
+     "checked": [
+      "usgs-auburn-1945-24k"
+     ],
+     "accuracy_m": 25,
+     "note": "OpenStreetMap position; drawn over the sheets listed, where it falls on the track they draw."
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.02497,
+     40.57653
+    ]
+   }
+  }
+ ]
+}

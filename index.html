@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Anthracite Railroads of Pennsylvania</title>
+  <meta name="description" content="A historical map of the railroads of Pennsylvania's anthracite coal region, from the first gravity roads to today.">
+  <link rel="icon" href="icons/track.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#16181b">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Anthracite Railroads of Pennsylvania, reset map">
+      <img src="icons/track.svg" alt="" width="28" height="28">
+      <span class="brand-text">
+        <span class="brand-title">Anthracite Railroads</span>
+        <span class="brand-sub">of Pennsylvania</span>
+      </span>
+    </a>
+
+    <div class="tools">
+      <div class="search" role="search">
+        <label for="search-input" class="visually-hidden">Find a station, line, town or colliery</label>
+        <input id="search-input" type="search" placeholder="Find a station, line, town or colliery…" autocomplete="off"
+               role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </div>
+    </div>
+
+    <div class="site-menu" id="site-menu"></div>
+  </header>
+
+  <main class="stage">
+    <div id="map" aria-label="Map of anthracite region railroads"></div>
+
+    <div id="status" class="status" role="status" hidden></div>
+
+    <!-- Year slider -->
+    <form class="yearbar" id="yearbar" aria-label="Year shown on the map">
+      <label class="yearbar-all">
+        <input type="checkbox" id="all-years" checked>
+        <span>All years</span>
+      </label>
+      <label for="year" class="visually-hidden">Year</label>
+      <input type="range" id="year" min="1820" max="2026" step="1" value="2026" disabled>
+      <output id="year-out" for="year" class="yearbar-out">All</output>
+    </form>
+
+    <aside id="panel" class="panel" aria-labelledby="panel-name" aria-hidden="true" tabindex="-1">
+      <button type="button" class="panel-close" aria-label="Close details">&times;</button>
+      <div class="panel-body">
+        <p id="panel-tag" class="field-tag"></p>
+        <h2 id="panel-name"></h2>
+        <dl id="panel-facts" class="facts"></dl>
+
+        <h3>History</h3>
+        <p id="panel-history" class="history"></p>
+
+        <div id="panel-owners-wrap">
+          <h3>Owners</h3>
+          <ol id="panel-owners" class="owners"></ol>
+        </div>
+
+        <div id="panel-collieries-wrap" hidden>
+          <h3>Collieries served</h3>
+          <ul id="panel-collieries" class="related"></ul>
+        </div>
+
+        <div class="confidence">
+          <h3>How it was located</h3>
+          <p id="panel-located"></p>
+        </div>
+
+        <h3>Sources</h3>
+        <ul id="panel-sources" class="sources"></ul>
+
+        <button type="button" id="copy-link" class="copy-link">Copy link to this</button>
+        <p class="all-sources"><a href="about.html">All sources and how the map was made →</a></p>
+      </div>
+    </aside>
+  </main>
+
+  <noscript><p class="status">This map needs JavaScript to load.</p></noscript>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

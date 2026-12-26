@@ -1,0 +1,426 @@
+{
+    "about":  "Snapshot of colliery ids and names from the anthracite-collieries site, used to check and label \u0027collieries served\u0027. Rebuild with tools/update-collieries-index.ps1.",
+    "updated":  "2026-11-13",
+    "collieries":  {
+                       "alaska-colliery":  {
+                                               "name":  "Alaska Colliery",
+                                               "lon":  -76.43919,
+                                               "lat":  40.78119
+                                           },
+                       "bancroft-pioneer-colliery":  {
+                                                         "name":  "Bancroft Colliery (Pioneer Colliery)",
+                                                         "lon":  -76.33985,
+                                                         "lat":  40.77842
+                                                     },
+                       "bast-colliery":  {
+                                             "name":  "Bast Colliery",
+                                             "lon":  -76.32152,
+                                             "lat":  40.7937
+                                         },
+                       "bear-run-colliery":  {
+                                                 "name":  "Bear Run Colliery",
+                                                 "lon":  -76.18405,
+                                                 "lat":  40.8037
+                                             },
+                       "bear-valley-colliery":  {
+                                                    "name":  "Bear Valley Colliery",
+                                                    "lon":  -76.59194,
+                                                    "lat":  40.76983
+                                                },
+                       "big-mine-run-west-colliery":  {
+                                                          "name":  "Big Mine Run Colliery (West)",
+                                                          "lon":  -76.31975,
+                                                          "lat":  40.78582
+                                                      },
+                       "big-mountain-colliery":  {
+                                                     "name":  "Big Mountain Colliery",
+                                                     "lon":  -76.53839,
+                                                     "lat":  40.77281
+                                                 },
+                       "boston-run-colliery":  {
+                                                   "name":  "Boston Run Colliery",
+                                                   "lon":  -76.19012,
+                                                   "lat":  40.79867
+                                               },
+                       "buck-ridge-colliery":  {
+                                                   "name":  "Buck Ridge Colliery",
+                                                   "lon":  -76.52387,
+                                                   "lat":  40.78722
+                                               },
+                       "burnside-colliery":  {
+                                                 "name":  "Burnside Colliery",
+                                                 "lon":  -76.56236,
+                                                 "lat":  40.76893
+                                             },
+                       "centralia-colliery":  {
+                                                  "name":  "Centralia Colliery",
+                                                  "lon":  -76.33657,
+                                                  "lat":  40.80799
+                                              },
+                       "colorado-colliery":  {
+                                                 "name":  "Colorado Colliery",
+                                                 "lon":  -76.25436,
+                                                 "lat":  40.80109
+                                             },
+                       "continental-colliery":  {
+                                                    "name":  "Continental Colliery",
+                                                    "lon":  -76.31708,
+                                                    "lat":  40.80694
+                                                },
+                       "copley-colliery":  {
+                                               "name":  "Copley Colliery",
+                                               "lon":  -76.13608,
+                                               "lat":  40.82703
+                                           },
+                       "cuyler-colliery":  {
+                                               "name":  "Cuyler Colliery",
+                                               "lon":  -76.26654,
+                                               "lat":  40.81327
+                                           },
+                       "draper-colliery":  {
+                                               "name":  "Draper Colliery",
+                                               "lon":  -76.21432,
+                                               "lat":  40.79553
+                                           },
+                       "east-bear-ridge-colliery":  {
+                                                        "name":  "East Bear Ridge Colliery",
+                                                        "lon":  -76.23747,
+                                                        "lat":  40.79595
+                                                    },
+                       "ellangowan-colliery":  {
+                                                   "name":  "Ellangowan Colliery",
+                                                   "lon":  -76.17392,
+                                                   "lat":  40.81835
+                                               },
+                       "elmwood-colliery":  {
+                                                "name":  "Elmwood Colliery",
+                                                "lon":  -76.1523,
+                                                "lat":  40.81176
+                                            },
+                       "enterprise-colliery":  {
+                                                   "name":  "Enterprise Colliery",
+                                                   "lon":  -76.48828,
+                                                   "lat":  40.76956
+                                               },
+                       "furnace-colliery":  {
+                                                "name":  "Furnace Colliery",
+                                                "lon":  -76.20218,
+                                                "lat":  40.80446
+                                            },
+                       "gilberton-colliery":  {
+                                                  "name":  "Gilberton Colliery",
+                                                  "lon":  -76.20742,
+                                                  "lat":  40.80243
+                                              },
+                       "girard-colliery":  {
+                                               "name":  "Girard Colliery",
+                                               "lon":  -76.27488,
+                                               "lat":  40.79013
+                                           },
+                       "girard-mammoth-colliery":  {
+                                                       "name":  "Girard Mammoth Colliery",
+                                                       "lon":  -76.26504,
+                                                       "lat":  40.81425
+                                                   },
+                       "glen-burn-colliery":  {
+                                                  "name":  "Glen Burn Colliery",
+                                                  "lon":  -76.5641,
+                                                  "lat":  40.79386
+                                              },
+                       "glen-burn-no-1-slope":  {
+                                                    "name":  "Glen Burn No. 1 Slope (Mine Tour)",
+                                                    "lon":  -76.56348,
+                                                    "lat":  40.79382
+                                                },
+                       "glendon-colliery":  {
+                                                "name":  "Glendon Colliery",
+                                                "lon":  -76.13708,
+                                                "lat":  40.81966
+                                            },
+                       "greenback-colliery":  {
+                                                  "name":  "Greenback Colliery",
+                                                  "lon":  -76.532,
+                                                  "lat":  40.77865
+                                              },
+                       "greenough-colliery":  {
+                                                  "name":  "Greenough Colliery",
+                                                  "lon":  -76.46394,
+                                                  "lat":  40.80266
+                                              },
+                       "hammond-colliery":  {
+                                                "name":  "Hammond Colliery",
+                                                "lon":  -76.26703,
+                                                "lat":  40.80482
+                                            },
+                       "hartford-colliery":  {
+                                                 "name":  "Hartford Colliery",
+                                                 "lon":  -76.13424,
+                                                 "lat":  40.81174
+                                             },
+                       "hazel-dell-colliery":  {
+                                                   "name":  "Hazel Dell Colliery",
+                                                   "lon":  -76.33297,
+                                                   "lat":  40.80327
+                                               },
+                       "henry-clay-colliery":  {
+                                                   "name":  "Henry Clay Colliery",
+                                                   "lon":  -76.548,
+                                                   "lat":  40.77817
+                                               },
+                       "hickory-ridge-colliery":  {
+                                                      "name":  "Hickory Ridge Colliery",
+                                                      "lon":  -76.49203,
+                                                      "lat":  40.80518
+                                                  },
+                       "hickory-swamp-colliery":  {
+                                                      "name":  "Hickory Swamp Colliery",
+                                                      "lon":  -76.51351,
+                                                      "lat":  40.80067
+                                                  },
+                       "indian-ridge-colliery":  {
+                                                     "name":  "Indian Ridge Colliery",
+                                                     "lon":  -76.19094,
+                                                     "lat":  40.82218
+                                                 },
+                       "kehley-run-colliery":  {
+                                                   "name":  "Kehley Run Colliery",
+                                                   "lon":  -76.19611,
+                                                   "lat":  40.82423
+                                               },
+                       "knickerbocker-colliery":  {
+                                                      "name":  "Knickerbocker Colliery",
+                                                      "lon":  -76.16933,
+                                                      "lat":  40.82395
+                                                  },
+                       "kohinoor-colliery":  {
+                                                 "name":  "Kohinoor Colliery",
+                                                 "lon":  -76.21131,
+                                                 "lat":  40.81945
+                                             },
+                       "lawrence-colliery":  {
+                                                 "name":  "Lawrence Colliery",
+                                                 "lon":  -76.23587,
+                                                 "lat":  40.79263
+                                             },
+                       "locustdale-potts-colliery":  {
+                                                         "name":  "Locustdale (Potts) Colliery",
+                                                         "lon":  -76.37514,
+                                                         "lat":  40.78083
+                                                     },
+                       "locust-gap-colliery":  {
+                                                   "name":  "Locust Gap Colliery",
+                                                   "lon":  -76.44321,
+                                                   "lat":  40.77183
+                                               },
+                       "locust-spring-colliery":  {
+                                                      "name":  "Locust Spring Colliery",
+                                                      "lon":  -76.44483,
+                                                      "lat":  40.76598
+                                                  },
+                       "locust-summit-central-breaker":  {
+                                                             "name":  "Locust Summit Central Breaker",
+                                                             "lon":  -76.41009,
+                                                             "lat":  40.77437
+                                                         },
+                       "logan-colliery":  {
+                                              "name":  "Logan Colliery",
+                                              "lon":  -76.35846,
+                                              "lat":  40.80137
+                                          },
+                       "luke-fidler-colliery":  {
+                                                    "name":  "Luke Fidler Colliery",
+                                                    "lon":  -76.53883,
+                                                    "lat":  40.79002
+                                                },
+                       "mahanoy-city-colliery":  {
+                                                     "name":  "Mahanoy City Colliery",
+                                                     "lon":  -76.14422,
+                                                     "lat":  40.81603
+                                                 },
+                       "maple-hill-colliery":  {
+                                                   "name":  "Maple Hill Colliery",
+                                                   "lon":  -76.17485,
+                                                   "lat":  40.81389
+                                               },
+                       "maysville-colliery":  {
+                                                  "name":  "Maysville Colliery",
+                                                  "lon":  -76.50555,
+                                                  "lat":  40.785
+                                              },
+                       "midvalley-colliery":  {
+                                                  "name":  "Midvalley Colliery",
+                                                  "lon":  -76.36125,
+                                                  "lat":  40.82081
+                                              },
+                       "morea-colliery":  {
+                                              "name":  "Morea Colliery",
+                                              "lon":  -76.17082,
+                                              "lat":  40.78498
+                                          },
+                       "mount-carmel-colliery":  {
+                                                     "name":  "Mount Carmel Colliery",
+                                                     "lon":  -76.40163,
+                                                     "lat":  40.79822
+                                                 },
+                       "natalie-colliery":  {
+                                                "name":  "Natalie Colliery",
+                                                "lon":  -76.46724,
+                                                "lat":  40.8182
+                                            },
+                       "new-boston-colliery":  {
+                                                   "name":  "New Boston Colliery",
+                                                   "lon":  -76.14851,
+                                                   "lat":  40.79617
+                                               },
+                       "north-franklin-1-colliery":  {
+                                                         "name":  "North Franklin No. 1 Colliery",
+                                                         "lon":  -76.68381,
+                                                         "lat":  40.77623
+                                                     },
+                       "north-franklin-2-colliery":  {
+                                                         "name":  "North Franklin No. 2 Colliery",
+                                                         "lon":  -76.6791,
+                                                         "lat":  40.7706
+                                                     },
+                       "north-mahanoy-colliery":  {
+                                                      "name":  "North Mahanoy Colliery",
+                                                      "lon":  -76.13934,
+                                                      "lat":  40.82027
+                                                  },
+                       "packer-no-2-colliery":  {
+                                                    "name":  "Shenandoah Lost Creek Colliery (Packer No. 2)",
+                                                    "lon":  -76.24118,
+                                                    "lat":  40.81035
+                                                },
+                       "packer-no-4-colliery":  {
+                                                    "name":  "Packer No. 4 Colliery",
+                                                    "lon":  -76.229,
+                                                    "lat":  40.81406
+                                                },
+                       "pennsylvania-colliery":  {
+                                                     "name":  "Pennsylvania Colliery",
+                                                     "lon":  -76.44597,
+                                                     "lat":  40.79728
+                                                 },
+                       "plank-ridge-colliery":  {
+                                                    "name":  "Plank Ridge Colliery",
+                                                    "lon":  -76.19596,
+                                                    "lat":  40.82037
+                                                },
+                       "preston-no-1-colliery":  {
+                                                     "name":  "Preston No. 1 Colliery",
+                                                     "lon":  -76.29068,
+                                                     "lat":  40.79708
+                                                 },
+                       "preston-no-2-colliery":  {
+                                                     "name":  "Preston No. 2 Colliery",
+                                                     "lon":  -76.28787,
+                                                     "lat":  40.79835
+                                                 },
+                       "preston-no-3-colliery":  {
+                                                     "name":  "Preston No. 3 Colliery",
+                                                     "lon":  -76.2938,
+                                                     "lat":  40.78882
+                                                 },
+                       "primrose-colliery":  {
+                                                 "name":  "Primrose Colliery",
+                                                 "lon":  -76.12203,
+                                                 "lat":  40.82021
+                                             },
+                       "reliance-colliery":  {
+                                                 "name":  "Reliance Colliery",
+                                                 "lon":  -76.41889,
+                                                 "lat":  40.78781
+                                             },
+                       "richards-colliery":  {
+                                                 "name":  "Richards Colliery",
+                                                 "lon":  -76.42236,
+                                                 "lat":  40.80822
+                                             },
+                       "sayre-colliery":  {
+                                              "name":  "Sayre Colliery",
+                                              "lon":  -76.4007,
+                                              "lat":  40.80328
+                                          },
+                       "schuylkill-colliery":  {
+                                                   "name":  "Schuylkill Colliery",
+                                                   "lon":  -76.13881,
+                                                   "lat":  40.82245
+                                               },
+                       "scott-colliery":  {
+                                              "name":  "Scott Colliery",
+                                              "lon":  -76.47431,
+                                              "lat":  40.78926
+                                          },
+                       "shenandoah-city-colliery":  {
+                                                        "name":  "Shenandoah City Colliery",
+                                                        "lon":  -76.19808,
+                                                        "lat":  40.81612
+                                                    },
+                       "sioux-colliery":  {
+                                              "name":  "Sioux Colliery",
+                                              "lon":  -76.43468,
+                                              "lat":  40.80079
+                                          },
+                       "stanton-colliery":  {
+                                                "name":  "Stanton Colliery",
+                                                "lon":  -76.23084,
+                                                "lat":  40.79785
+                                            },
+                       "sterling-colliery":  {
+                                                 "name":  "Sterling Colliery",
+                                                 "lon":  -76.56594,
+                                                 "lat":  40.77214
+                                             },
+                       "st-nicholas-breaker":  {
+                                                   "name":  "Saint Nicholas Colliery / St. Nicholas Breaker",
+                                                   "lon":  -76.17881,
+                                                   "lat":  40.80809
+                                               },
+                       "suffolk-colliery":  {
+                                                "name":  "Suffolk Colliery",
+                                                "lon":  -76.17786,
+                                                "lat":  40.809
+                                            },
+                       "tunnel-ridge-colliery":  {
+                                                     "name":  "Tunnel Ridge Colliery",
+                                                     "lon":  -76.15569,
+                                                     "lat":  40.80664
+                                                 },
+                       "turkey-run-colliery":  {
+                                                   "name":  "Turkey Run Colliery",
+                                                   "lon":  -76.21,
+                                                   "lat":  40.81258
+                                               },
+                       "west-bear-ridge-colliery":  {
+                                                        "name":  "West Bear Ridge Colliery",
+                                                        "lon":  -76.24869,
+                                                        "lat":  40.79392
+                                                    },
+                       "west-lehigh-colliery":  {
+                                                    "name":  "West Lehigh Colliery",
+                                                    "lon":  -76.13371,
+                                                    "lat":  40.83198
+                                                },
+                       "weston-colliery":  {
+                                               "name":  "Weston Colliery",
+                                               "lon":  -76.22277,
+                                               "lat":  40.81837
+                                           },
+                       "west-shenandoah-colliery":  {
+                                                        "name":  "West Shenandoah Colliery",
+                                                        "lon":  -76.20948,
+                                                        "lat":  40.81628
+                                                    },
+                       "william-penn-colliery":  {
+                                                     "name":  "William Penn Colliery",
+                                                     "lon":  -76.22809,
+                                                     "lat":  40.81008
+                                                 },
+                       "yatesville-colliery":  {
+                                                   "name":  "Yatesville Colliery",
+                                                   "lon":  -76.16497,
+                                                   "lat":  40.82187
+                                               }
+                   }
+}

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>About · Anthracite Railroads of Pennsylvania</title>
+  <meta name="description" content="How the Anthracite Railroads of Pennsylvania map was made, and every source behind it.">
+  <link rel="icon" href="icons/track.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#16181b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body class="page">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Back to the map">
+      <img src="icons/track.svg" alt="" width="28" height="28">
+      <span class="brand-text">
+        <span class="brand-title">Anthracite Railroads</span>
+        <span class="brand-sub">of Pennsylvania</span>
+      </span>
+    </a>
+    <div class="site-menu" id="site-menu"></div>
+  </header>
+
+  <main class="page-main prose">
+    <h1>About this map</h1>
+    <p class="page-intro">A map of the railroads that carried Pennsylvania's anthracite, from the first gravity roads of the 1820s to the lines still running today. It is a companion to the <a href="https://anthracite-history.github.io/anthracite-collieries/">Anthracite Collieries of Pennsylvania</a> map.</p>
+
+    <div class="stat-row" aria-live="polite">
+      <div class="stat"><b id="stat-lines">–</b><span>stretches of track</span></div>
+      <div class="stat"><b id="stat-points">–</b><span>stations and other places</span></div>
+      <div class="stat"><b id="stat-sheets">–</b><span>map sheets used</span></div>
+      <div class="stat"><b id="stat-missing">–</b><span>not yet mapped</span></div>
+    </div>
+
+    <h2>How it is made</h2>
+    <p>Nothing on the map is drawn from memory or guessed. Every line and point is traced from a named map or taken from a named dataset, and each one says which, with an estimate of how far off its position might be. Anything that is known to have existed but can't be found on a map yet is kept on a separate "not yet mapped" list and is not drawn.</p>
+    <p>This page will be filled in with the full method and the coverage report as the map grows.</p>
+
+    <h2>Map sheets and datasets used</h2>
+    <ul id="sheet-list"><li>Loading…</li></ul>
+
+    <h2>Where the information comes from</h2>
+    <ul>
+      <li><a href="https://ngmdb.usgs.gov/topoview/">USGS topoView</a>: historical topographic maps, the main source for tracing.</li>
+      <li><a href="https://www.minemaps.psu.edu/">Pennsylvania Mine Map Atlas</a>: colliery track.</li>
+      <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors (ODbL): abandoned-railway data, checked against the old maps.</li>
+      <li><a href="https://www.pasda.psu.edu/">PASDA</a> and PennDOT rail data: lines in service today.</li>
+      <li>ICC valuation maps, railroad annual reports, employee timetables and state mine reports, on HathiTrust, the Internet Archive and the Library of Congress.</li>
+    </ul>
+    <p>Base maps: satellite imagery and scanned USGS topographic maps from Esri; street map from OpenStreetMap.</p>
+  </main>
+
+  <script src="js/menu.js"></script>
+  <script>
+    (function () {
+      function get(p) { return fetch(p).then(function (r) { return r.json(); }); }
+      Promise.all([get('data/lines.geojson'), get('data/points.geojson'), get('data/sheets.json'), get('data/not-yet-mapped.json')]).then(function (d) {
+        var sheets = d[2].sheets, ids = Object.keys(sheets);
+        document.getElementById('stat-lines').textContent = d[0].features.length;
+        document.getElementById('stat-points').textContent = d[1].features.length;
+        document.getElementById('stat-sheets').textContent = ids.length;
+        document.getElementById('stat-missing').textContent = d[3].items.length;
+        var list = document.getElementById('sheet-list');
+        list.textContent = '';
+        ids.sort(function (a, b) { return sheets[a].title.localeCompare(sheets[b].title); }).forEach(function (id) {
+          var s = sheets[id], li = document.createElement('li'), a = document.createElement('a');
+          a.href = s.url;
+          a.textContent = s.title;
+          li.appendChild(a);
+          li.appendChild(document.createTextNode(', ' + (s.year_approx ? 'about ' : '') + (s.year || 'undated') +
+            (s.scale ? ', 1:' + s.scale.toLocaleString('en-US') : '') + '. ' + s.publisher + '.'));
+          list.appendChild(li);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
